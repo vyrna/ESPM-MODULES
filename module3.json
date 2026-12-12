@@ -1,0 +1,2033 @@
+[
+  {
+    "id": "espm15-m03-l16-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "easy",
+    "question": "Approximately how many people were on Earth at the time of the population lecture in 2026?",
+    "explanation": "The lecture rounds the population to about 8 billion; the 8-billion milestone was reached in November 2022.",
+    "options": [
+      "4 billion",
+      "8 billion",
+      "10 billion",
+      "14 billion"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l16-q002",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "easy",
+    "question": "According to the UN projection graph in the lecture, approximately when and at what size does world population peak?",
+    "explanation": "The median projection levels off around the mid-2080s at about 10 billion people; projections are uncertain.",
+    "options": [
+      "Around 2030, about 14 billion",
+      "Around 2100, about 20 billion",
+      "Around 2050, about 5 billion",
+      "Around the 2080s, about 10 billion"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l16-q003",
+    "type": "fill_blank",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "easy",
+    "question": "The approximate replacement fertility rate is ___ children per woman.",
+    "explanation": "About 2.1 children per woman replaces a generation under typical low-mortality conditions.",
+    "acceptedAnswers": [
+      "2.1",
+      "2.1 children"
+    ]
+  },
+  {
+    "id": "espm15-m03-l16-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "medium",
+    "question": "Why does population often grow rapidly during the early demographic transition?",
+    "explanation": "Improved food and sanitation lower mortality before fertility falls, so births exceed deaths.",
+    "options": [
+      "Death rates decline while birth rates remain high",
+      "Birth rates decline before death rates",
+      "Birth and death rates fall equally",
+      "Life expectancy declines"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l16-q005",
+    "type": "ordering",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "medium",
+    "question": "Order the stages of the demographic transition from earliest to latest.",
+    "explanation": "Mortality falls first, then fertility declines, producing slower growth and an older population.",
+    "items": [
+      "High birth and death rates",
+      "Death rates fall and population grows",
+      "Birth rates fall",
+      "Low birth and death rates and population aging"
+    ]
+  },
+  {
+    "id": "espm15-m03-l16-q006",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "easy",
+    "question": "Which factor most strongly affects population forecasts 5–10 years ahead, according to the lecture?",
+    "explanation": "Most people who will be alive in the near future are already alive.",
+    "options": [
+      "Planetary albedo",
+      "Ocean circulation",
+      "Fertility 50 years from now",
+      "Current population"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l16-q007",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "medium",
+    "question": "Why do population projections become more uncertain beyond 25 years?",
+    "explanation": "Future fertility determines how many people are born, and small differences compound across generations.",
+    "options": [
+      "Replacement fertility is constantly rising",
+      "Death rates must always be zero",
+      "Future fertility rates are uncertain",
+      "Current population cannot be measured"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l16-q008",
+    "type": "multiple_select",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "medium",
+    "question": "Which changes can contribute to declining birth rates during the demographic transition? Select all that apply.",
+    "explanation": "Education, contraception and changes in household economics can reduce desired or actual family size.",
+    "options": [
+      "Increased education and status of women",
+      "Urbanization and reduced reliance on subsistence farming",
+      "Higher infant mortality as the main driver",
+      "Greater access to contraception"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m03-l16-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "easy",
+    "question": "What defines a stable equilibrium state?",
+    "explanation": "A stable state tends to recover after a small disturbance rather than moving farther away.",
+    "options": [
+      "A system returns after a small displacement",
+      "A system has no feedbacks",
+      "A small disturbance always causes a state shift",
+      "A system never changes at all"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l16-q010",
+    "type": "matching",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "easy",
+    "question": "Match each ball-and-cup diagram feature to its meaning.",
+    "explanation": "The ball is the system state; a valley restores it, a hilltop is unstable, and deeper valleys indicate greater resistance to shifts.",
+    "pairs": [
+      {
+        "term": "Ball",
+        "definition": "System state"
+      },
+      {
+        "term": "Valley bottom",
+        "definition": "Stable equilibrium"
+      },
+      {
+        "term": "Hilltop",
+        "definition": "Unstable equilibrium"
+      },
+      {
+        "term": "Cup depth",
+        "definition": "Resilience to a state shift"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l16-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "medium",
+    "question": "A grassland recovers to its original vegetation after a drought. What does this indicate?",
+    "explanation": "Recovery after the disturbance is evidence of resilience to that disturbance, not immunity to all future shocks.",
+    "options": [
+      "Resilience to the drought",
+      "Proof that future droughts cannot cause change",
+      "An unstable equilibrium",
+      "Permanent loss of stability"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l16-q012",
+    "type": "ordering",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "hard",
+    "question": "Order the four stages in the lecture's erosion-of-resilience diagram.",
+    "explanation": "Slow changes make the original state less resilient; a later trigger can push the system into another stable state.",
+    "items": [
+      "Initial stable state",
+      "Gradual erosion of resilience",
+      "Trigger causes a regime shift",
+      "Alternative stable state"
+    ]
+  },
+  {
+    "id": "espm15-m03-l16-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "hard",
+    "question": "A clear lake accumulates phosphorus for years but stays clear. A flood then causes persistent turbid water. Which interpretation fits?",
+    "explanation": "Phosphorus accumulation erodes resilience; the flood triggers a shift to an alternative stable state.",
+    "options": [
+      "The original state was necessarily unstable from the start",
+      "A temporary change with full recovery",
+      "The flood alone proves phosphorus was irrelevant",
+      "Slow resilience loss followed by a trigger"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l16-q014",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "medium",
+    "question": "How can removing top predators reduce kelp forest resilience?",
+    "explanation": "Predator loss can allow sea urchins to dominate after a disturbance, reducing kelp.",
+    "options": [
+      "It can favor sea urchin dominance after a disturbance",
+      "It removes the possibility of a regime shift",
+      "It deepens the original kelp state's resilience",
+      "It always increases kelp growth"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l16-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "easy",
+    "question": "What is a planetary boundary?",
+    "explanation": "A boundary is a precautionary control-variable limit set before dangerous Earth-system changes.",
+    "options": [
+      "A safety limit set before a dangerous threshold",
+      "An exact point of irreversible collapse",
+      "An annual population target",
+      "A national border"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l16-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "medium",
+    "question": "What does crossing a planetary boundary indicate?",
+    "explanation": "Crossing the boundary enters a zone of increasing risk; it does not establish that the threshold has been crossed.",
+    "options": [
+      "Risk of damaging Earth-system change has increased",
+      "The system is guaranteed to recover",
+      "The Earth system has completely collapsed",
+      "An irreversible threshold has necessarily been crossed"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l16-q017",
+    "type": "matching",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "medium",
+    "question": "Match each planetary boundary concept with its description.",
+    "explanation": "The boundary is a precautionary limit; the threshold concerns nonlinear change in system functioning.",
+    "pairs": [
+      {
+        "term": "Safe operating space",
+        "definition": "Conditions below the boundary"
+      },
+      {
+        "term": "Planetary boundary",
+        "definition": "Precautionary control-variable limit"
+      },
+      {
+        "term": "Zone of increasing risk",
+        "definition": "Risk rises beyond the boundary"
+      },
+      {
+        "term": "Threshold",
+        "definition": "Biophysical nonlinear transition"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l16-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "easy",
+    "question": "How many of the nine planetary boundaries are beyond the safe operating space in the lecture's 2026 status diagram?",
+    "explanation": "The diagram shows seven exceeded categories, including ocean acidification; count categories rather than individual nitrogen and phosphorus wedges.",
+    "options": [
+      "Seven",
+      "Nine",
+      "Five",
+      "Three"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l16-q019",
+    "type": "multiple_select",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "medium",
+    "question": "Which boundaries are shown as exceeded in the lecture's 2026 status diagram? Select all that apply.",
+    "explanation": "Climate change, biosphere integrity and biogeochemical flows extend outside the green safe space.",
+    "options": [
+      "Biogeochemical flows",
+      "Stratospheric ozone depletion",
+      "Biosphere integrity",
+      "Climate change"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m03-l16-q020",
+    "type": "multiple_choice",
+    "topic": "Lecture 16: Population and Planetary Boundaries",
+    "difficulty": "hard",
+    "question": "Which example connects a planetary boundary exceedance to a consequence covered in the course?",
+    "explanation": "Excess reactive nitrogen and phosphorus can stimulate algal blooms and oxygen depletion in aquatic systems.",
+    "options": [
+      "Excess fertilizer disrupts biogeochemical flows and contributes to eutrophication",
+      "Ocean acidification increases atmospheric nitrogen directly",
+      "Biodiversity loss prevents any climate change",
+      "Ozone recovery causes nitrogen fixation to stop"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l17-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "easy",
+    "question": "What is soil pollution?",
+    "explanation": "Pollution alters soil quality in ways that threaten normal use, public health or the environment.",
+    "options": [
+      "Only the presence of visible trash",
+      "Any increase in soil moisture",
+      "Any natural difference in soil color",
+      "Introduction of substances or organisms that harm soil quality"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l17-q002",
+    "type": "matching",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "easy",
+    "question": "Match each pollution source with its description.",
+    "explanation": "Point sources are identifiable locations; non-point sources are diffuse inputs spread across an area.",
+    "pairs": [
+      {
+        "term": "Point source",
+        "definition": "A leaking pipe or single discharge location"
+      },
+      {
+        "term": "Non-point source",
+        "definition": "Runoff from many fields or lawns"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l17-q003",
+    "type": "matching",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "easy",
+    "question": "Match the contaminant category to an example.",
+    "explanation": "Metals and radionuclides are inorganic; petroleum and many pesticides are organic contaminants.",
+    "pairs": [
+      {
+        "term": "Inorganic metal(loid)",
+        "definition": "Arsenic"
+      },
+      {
+        "term": "Inorganic radionuclide",
+        "definition": "Uranium"
+      },
+      {
+        "term": "Organic contaminant",
+        "definition": "Petroleum hydrocarbons"
+      },
+      {
+        "term": "Emerging contaminant",
+        "definition": "Microplastics"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l17-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "easy",
+    "question": "Which contaminant can microorganisms potentially use as a food or energy source and degrade?",
+    "explanation": "Microbes can break down suitable organic molecules, unlike elemental metals.",
+    "options": [
+      "Uranium",
+      "Petroleum hydrocarbons",
+      "Lead",
+      "Arsenic"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l17-q005",
+    "type": "true_false",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "easy",
+    "question": "Microorganisms can completely biodegrade elemental lead into carbon dioxide.",
+    "explanation": "Lead cannot be destroyed by biodegradation; it can be removed or changed into less available forms.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l17-q006",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "easy",
+    "question": "What are emerging contaminants in the lecture's framing?",
+    "explanation": "These are substances newly detected or found at unexpected levels, such as pharmaceuticals and microplastics.",
+    "options": [
+      "Pollutants already eliminated from water",
+      "Only pollutants invented this year",
+      "Only naturally occurring metals",
+      "Substances newly detected or found at unexpected levels"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l17-q007",
+    "type": "multiple_select",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "easy",
+    "question": "Which are routes through which humans may be exposed to soil pollutants? Select all that apply.",
+    "explanation": "Contaminants can enter through the mouth, lungs or skin.",
+    "options": [
+      "Photosynthesis",
+      "Inhalation",
+      "Ingestion",
+      "Dermal contact"
+    ],
+    "correct": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m03-l17-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "medium",
+    "question": "What does bioavailability describe for a soil pollutant?",
+    "explanation": "A pollutant's chemical form and binding to soil influence how readily an organism can absorb it.",
+    "options": [
+      "The fraction accessible for uptake by organisms",
+      "The number of sources of pollution",
+      "The total soil mass",
+      "The time since soil formed"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l17-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "hard",
+    "question": "Two soils contain the same total lead concentration, but lead is strongly immobilized in one. Which is likely to have lower uptake, other conditions equal?",
+    "explanation": "Strong binding reduces available lead even though total concentration has not changed.",
+    "options": [
+      "The soil with more available lead",
+      "The soil with immobilized lead",
+      "Neither can contain lead",
+      "Both must have identical uptake"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l17-q010",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "medium",
+    "question": "Why were tube wells installed in Bangladesh in the 1970s?",
+    "explanation": "Wells were intended to reduce exposure to disease-causing organisms in surface water.",
+    "options": [
+      "To increase pesticide use",
+      "To avoid surface-water pathogens",
+      "To remove all dissolved minerals",
+      "To add arsenic to drinking water"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l17-q011",
+    "type": "ordering",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "medium",
+    "question": "Order the events in the Bangladesh arsenic case.",
+    "explanation": "A response to microbial contamination unintentionally exposed people to arsenic in groundwater.",
+    "items": [
+      "Surface-water pathogens threaten health",
+      "Tube wells are installed",
+      "People consume arsenic-contaminated groundwater",
+      "Long-term arsenic poisoning is recognized"
+    ]
+  },
+  {
+    "id": "espm15-m03-l17-q012",
+    "type": "multiple_select",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "easy",
+    "question": "Which soil and water problems can result from agricultural fertilizer use? Select all that apply.",
+    "explanation": "Fertilizer can introduce metals to soil and excess nutrients to surface water and groundwater.",
+    "options": [
+      "Heavy metal additions to soil",
+      "Eutrophication of surface water",
+      "Removal of all soil pollutants",
+      "Nitrate contamination of groundwater"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m03-l17-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "medium",
+    "question": "A pesticide becomes more concentrated in predators than in their prey. Which process is occurring?",
+    "explanation": "Persistent pollutants can reach higher concentrations at successive trophic levels.",
+    "options": [
+      "Nitrogen fixation",
+      "Biostimulation",
+      "Denitrification",
+      "Biomagnification"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l17-q014",
+    "type": "matching",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "medium",
+    "question": "Match each of the five remediation approaches to its main action.",
+    "explanation": "These methods differ in whether they isolate, move, stabilize or biologically treat contamination.",
+    "pairs": [
+      {
+        "term": "Containment",
+        "definition": "Isolate pollution with barriers or caps"
+      },
+      {
+        "term": "Dig and dump",
+        "definition": "Excavate and move soil to a landfill"
+      },
+      {
+        "term": "Soil amendments",
+        "definition": "Immobilize contaminants in place"
+      },
+      {
+        "term": "Bioremediation",
+        "definition": "Use organisms to degrade suitable pollutants"
+      },
+      {
+        "term": "Phytoremediation",
+        "definition": "Use plants to remove, contain or render pollutants less harmful"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l17-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "medium",
+    "question": "Why is dig and dump considered less sustainable in the lecture?",
+    "explanation": "Excavation disturbs soil and disposal shifts pollution elsewhere while requiring landfill space and replacement soil.",
+    "options": [
+      "It creates new soil rapidly",
+      "It moves contaminated soil and consumes land and clean fill",
+      "It requires no transport or disturbance",
+      "It destroys every metal without waste"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l17-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "medium",
+    "question": "What is a drawback of in situ containment?",
+    "explanation": "Containment can limit exposure but leaves contaminants behind and may restrict future use.",
+    "options": [
+      "It always removes all pollutants",
+      "Contaminants remain at the site",
+      "It requires complete excavation",
+      "It necessarily increases bioavailability"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l17-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "medium",
+    "question": "How did mineral amendments reduce lead bioavailability in the Oakland example?",
+    "explanation": "Phosphate helped convert available lead into a less bioavailable mineral, pyromorphite.",
+    "options": [
+      "By transferring lead into the atmosphere",
+      "By converting lead to carbon dioxide",
+      "By making lead more soluble",
+      "By stabilizing lead in a less available mineral"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l17-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "medium",
+    "question": "Adding nitrogen and phosphorus to stimulate oil-degrading microbes is an example of what?",
+    "explanation": "Biostimulation provides resources to existing microorganisms so they can degrade petroleum faster.",
+    "options": [
+      "Biomagnification",
+      "Dig and dump",
+      "Containment",
+      "Biostimulation"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l17-q019",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "medium",
+    "question": "Plants absorb a soil contaminant into harvestable shoots. Which method is being used?",
+    "explanation": "Plant uptake followed by harvesting is one form of phytoremediation.",
+    "options": [
+      "Containment",
+      "Biomagnification",
+      "Phytoremediation",
+      "Physical excavation"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l17-q020",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "hard",
+    "question": "Which method is most appropriate for a large, mildly polluted site with biodegradable hydrocarbons when low disturbance matters and time is available?",
+    "explanation": "In situ bioremediation can degrade suitable organic contaminants without excavating the entire site.",
+    "options": [
+      "Seal the site without treating it",
+      "Add lead to the soil",
+      "Excavate and landfill all soil",
+      "In situ bioremediation"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l17-q021",
+    "type": "multiple_choice",
+    "topic": "Lecture 17: Soil Pollution and Remediation",
+    "difficulty": "hard",
+    "question": "Which tradeoff is illustrated by the lecture's cost-disturbance versus remediation-time graph?",
+    "explanation": "Excavation is relatively fast but expensive and disruptive; plant-based treatment tends to take longer with less disturbance.",
+    "options": [
+      "Natural attenuation has the greatest excavation cost",
+      "Excavation is faster but more disruptive than phytoremediation",
+      "All approaches have identical cost and time",
+      "Phytoremediation is always fastest and most disruptive"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l19-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "easy",
+    "question": "According to the lecture's target graph, what was California AB 32's 2020 emissions target?",
+    "explanation": "AB 32 aimed to bring statewide greenhouse gas emissions back to 1990 levels by 2020.",
+    "options": [
+      "Return to 1990 emissions levels",
+      "Reach zero emissions by 2020",
+      "Double 1990 emissions",
+      "Reach 40% above 1990 levels"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l19-q002",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "easy",
+    "question": "What 2030 emissions target is shown for California SB 32?",
+    "explanation": "SB 32's target is 40% below 1990 greenhouse gas emissions.",
+    "options": [
+      "Return to 2020 levels",
+      "80% above 1990 levels",
+      "40% below 1990 levels",
+      "40% above 1990 levels"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l19-q003",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "hard",
+    "question": "If a simplified 1990 emissions baseline is 400 million tons CO2e, what level represents a 40% reduction?",
+    "explanation": "A 40% reduction leaves 60% of the baseline: 400 × 0.60 = 240 million tons.",
+    "options": [
+      "160 million tons",
+      "240 million tons",
+      "560 million tons",
+      "360 million tons"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l19-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "easy",
+    "question": "Which sector had the largest directly assigned share of California greenhouse gas emissions in the lecture's 2022 inventory?",
+    "explanation": "Transportation accounted for 39%, ahead of industrial emissions at 23%.",
+    "options": [
+      "Residential buildings",
+      "Transportation",
+      "Agriculture",
+      "Electricity imports"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l19-q005",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "medium",
+    "question": "Why can the total emissions associated with transportation exceed the 39% assigned directly to transportation in the lecture's pie chart?",
+    "explanation": "Some activities supporting transportation, such as petroleum refining, are counted in the industrial sector.",
+    "options": [
+      "Transportation emissions are counted only in agriculture",
+      "Some fuel-production emissions are counted as industrial",
+      "The chart counts only electric vehicles",
+      "The chart excludes all passenger vehicles"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l19-q006",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "easy",
+    "question": "What does VMT stand for in transportation policy?",
+    "explanation": "Vehicle miles traveled measures the distance driven by vehicles.",
+    "options": [
+      "Verified mitigation target",
+      "Vehicle manufacturing totals",
+      "Variable methane transport",
+      "Vehicle miles traveled"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l19-q007",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "medium",
+    "question": "Why can low-density, auto-oriented urban development increase greenhouse gas emissions?",
+    "explanation": "Spreading destinations apart makes driving more necessary and can increase vehicle miles traveled.",
+    "options": [
+      "It increases reliance on driving longer distances",
+      "It reduces travel distances for every household",
+      "It increases renewable electricity by itself",
+      "It always eliminates vehicle trips"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l19-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "medium",
+    "question": "Which housing policy was proposed to reduce VMT in California?",
+    "explanation": "Infill adds homes in existing developed areas, where destinations and transit may be closer.",
+    "options": [
+      "Relax zoning and streamline permits for infill housing",
+      "Require more long-distance commuting",
+      "Encourage remote low-density subdivisions",
+      "Remove housing near transit"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l19-q009",
+    "type": "multiple_select",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "medium",
+    "question": "Which transportation investments align with the lecture's low-carbon land-use strategies? Select all that apply.",
+    "explanation": "Transit, biking and pedestrian infrastructure can offer alternatives to driving alone.",
+    "options": [
+      "Bus-only lanes",
+      "Transit investment in infill areas",
+      "Bike and pedestrian infrastructure",
+      "Prioritize new auto-oriented development"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "espm15-m03-l19-q010",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "medium",
+    "question": "Why does the lecture link land-use planning to wildfire risk?",
+    "explanation": "Development in fire-prone areas can increase exposure to wildfire; infill can avoid some expansion into these areas.",
+    "options": [
+      "Wildfire risk is independent of development location",
+      "Vehicle miles traveled determines all fire behavior",
+      "Infill housing directly causes every wildfire",
+      "Location of new housing affects exposure to fire-prone landscapes"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l19-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "medium",
+    "question": "Why can California's climate policy have influence beyond its borders?",
+    "explanation": "The lecture links California policy to national policy; a large market can influence investment and wider adoption of standards.",
+    "options": [
+      "It has no connection to national markets",
+      "Its large market and policy leadership can shape broader adoption",
+      "California directly writes laws for every state",
+      "Its policies apply automatically worldwide"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l19-q012",
+    "type": "matching",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "medium",
+    "question": "Match each zero-emission transportation policy tool to an example.",
+    "explanation": "The lecture distinguishes mandates, incentives, support and regulation.",
+    "pairs": [
+      {
+        "term": "Mandate",
+        "definition": "Automaker zero-emission requirements"
+      },
+      {
+        "term": "Consumer incentive",
+        "definition": "Vehicle purchase rebate"
+      },
+      {
+        "term": "Subsidy or support",
+        "definition": "Funding charging infrastructure"
+      },
+      {
+        "term": "Regulation",
+        "definition": "Electricity rates for charging"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l19-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "easy",
+    "question": "What broad trend does the lecture highlight for electric vehicles and supporting technologies?",
+    "explanation": "EV deployment and charging availability have expanded while lithium battery prices fell in the period shown.",
+    "options": [
+      "Growing deployment and declining battery prices",
+      "No changes in charging infrastructure",
+      "A complete end to battery production",
+      "Declining deployment and rising battery prices throughout"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l19-q014",
+    "type": "matching",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "medium",
+    "question": "Match each battery supply-chain stage to its role.",
+    "explanation": "Battery production links mined and refined inputs to cell manufacturing, vehicle use and recycling.",
+    "pairs": [
+      {
+        "term": "Raw material extraction",
+        "definition": "Obtain lithium, cobalt and other minerals"
+      },
+      {
+        "term": "Cell manufacturing",
+        "definition": "Make battery cells from processed materials"
+      },
+      {
+        "term": "Vehicle manufacturing",
+        "definition": "Install battery packs in vehicles"
+      },
+      {
+        "term": "Recycling",
+        "definition": "Recover materials for possible reuse"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l19-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "medium",
+    "question": "Why is battery material supply a policy issue for electric vehicles?",
+    "explanation": "Scaling EVs requires mining, refining and manufacturing capacity as well as responsible material sourcing.",
+    "options": [
+      "Charging eliminates the need for battery production",
+      "Batteries require no raw materials",
+      "All battery materials are produced locally",
+      "Deployment depends on reliable mineral and manufacturing supply chains"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l19-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "easy",
+    "question": "What does net electricity load mean in the lecture's high net-load curve?",
+    "explanation": "Net load is electricity demand remaining after wind and solar generation are subtracted.",
+    "options": [
+      "Demand plus all wind generation",
+      "The total number of power plants",
+      "Total solar generation only",
+      "Demand minus wind and solar generation"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l19-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "hard",
+    "question": "Electricity demand is 40 GW, solar output 9 GW and wind output 3 GW. What is the net load?",
+    "explanation": "Subtract both renewable contributions: 40 − 9 − 3 = 28 GW.",
+    "options": [
+      "28 GW",
+      "37 GW",
+      "31 GW",
+      "52 GW"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l19-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "hard",
+    "question": "Demand stays high in the evening while solar output rapidly declines. What challenge results?",
+    "explanation": "Other resources must quickly increase output to cover the rising net load.",
+    "options": [
+      "A permanent surplus of solar energy",
+      "A guaranteed decrease in total electricity demand",
+      "A steep increase in net load requiring flexible supply",
+      "A lower need for storage or flexible generation"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l19-q019",
+    "type": "multiple_select",
+    "topic": "Lecture 19: Climate Change Policy",
+    "difficulty": "medium",
+    "question": "Which approaches help manage intermittent wind and solar generation? Select all that apply.",
+    "explanation": "Storage shifts energy in time, flexible demand shifts consumption, and imports diversify supply.",
+    "options": [
+      "Shift demand to times of high renewable output",
+      "Require demand to peak when solar output falls",
+      "Import electricity from other regions when available",
+      "Store energy in batteries"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m03-l20-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "easy",
+    "question": "Which California law establishes the human right to water as state policy?",
+    "explanation": "AB 685 recognizes the right to safe, clean, affordable and accessible water for basic human needs.",
+    "options": [
+      "SB 32",
+      "AB 32",
+      "SB 100",
+      "AB 685"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l20-q002",
+    "type": "multiple_select",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "easy",
+    "question": "Which components are part of California's human right to water? Select all that apply.",
+    "explanation": "A safe supply must also be physically accessible and affordable for basic needs.",
+    "options": [
+      "Unlimited free water for every commercial use",
+      "Accessible water",
+      "Safe and clean water",
+      "Affordable water"
+    ],
+    "correct": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m03-l20-q003",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "easy",
+    "question": "What helped bring about passage of AB 685?",
+    "explanation": "Years of grassroots organizing and advocacy by affected communities and allies helped establish the policy.",
+    "options": [
+      "Grassroots social movement organizing",
+      "Automatic implementation without advocacy",
+      "A decline in all water contamination",
+      "A change in ocean salinity"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l20-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "medium",
+    "question": "A household has running tap water but nitrate exceeds health standards. Which component of the right to water is directly unmet?",
+    "explanation": "Having water available is not enough if the water is unsafe to drink.",
+    "options": [
+      "Political district size",
+      "Affordability only",
+      "Accessibility only",
+      "Water quality"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l20-q005",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "medium",
+    "question": "A household has safe tap water but cannot afford the bill. Which component is unmet?",
+    "explanation": "The human right to water includes affordability, not just availability and safety.",
+    "options": [
+      "Groundwater recharge",
+      "Affordability",
+      "Water quality",
+      "Water temperature"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l20-q006",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "easy",
+    "question": "According to the lecture's summer 2026 data, approximately how many Californians were served by failing water systems?",
+    "explanation": "The slide reports 424,904 people served by 418 failing systems, approximately 425,000.",
+    "options": [
+      "425,000",
+      "4,250",
+      "42 million",
+      "418 people"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l20-q007",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "easy",
+    "question": "Which communities are disproportionately impacted by drinking-water disparities in California?",
+    "explanation": "The lecture emphasizes low-income communities, communities of color and unincorporated communities.",
+    "options": [
+      "Only communities with municipal governments",
+      "Low-income communities, communities of color and unincorporated communities",
+      "Only coastal cities",
+      "Only wealthy urban neighborhoods"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l20-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "easy",
+    "question": "What is an unincorporated community?",
+    "explanation": "It is a community outside an incorporated city and typically relies on county government for many public services.",
+    "options": [
+      "A community outside an incorporated municipality",
+      "A neighborhood within a city government by definition",
+      "A community without any residents",
+      "A privately owned water reservoir"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l20-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "easy",
+    "question": "Which water source is emphasized for rural unincorporated Central Valley communities such as Tooleville?",
+    "explanation": "The Tooleville framework describes groundwater reliance and local wells.",
+    "options": [
+      "Glacier melt delivered directly",
+      "Only rainwater tanks",
+      "Desalinated seawater",
+      "Groundwater from wells"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l20-q010",
+    "type": "matching",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "medium",
+    "question": "Match each Drinking Water Disparities Framework dimension to a Tooleville example.",
+    "explanation": "The framework separates natural conditions, infrastructure and sociopolitical conditions while showing that they interact.",
+    "pairs": [
+      {
+        "term": "Natural environment",
+        "definition": "Shallow water table and favorable climate for citrus"
+      },
+      {
+        "term": "Built environment",
+        "definition": "Aging pipes and wells exceeding nitrate standards"
+      },
+      {
+        "term": "Sociopolitical environment",
+        "definition": "Unincorporated community and historical disempowerment"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l20-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "medium",
+    "question": "Why can a small, low-income water system have difficulty financing treatment upgrades?",
+    "explanation": "Few customers and limited financial resources make it harder to spread fixed infrastructure costs.",
+    "options": [
+      "Small systems always have unlimited funding",
+      "A limited customer base and low economies of scale",
+      "Small systems cannot have contaminants",
+      "Treatment costs are independent of system size"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l20-q012",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "medium",
+    "question": "Which factor in Tooleville best represents the sociopolitical environment?",
+    "explanation": "Unincorporated status and historical disempowerment affect the ability to obtain resources and influence decisions.",
+    "options": [
+      "Nitrate in a well",
+      "Limited political representation",
+      "Shallow water table",
+      "Aging pipes"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l20-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "hard",
+    "question": "Agricultural nitrate reaches shallow groundwater; old wells cannot adequately address contamination; residents have limited political influence. What does this illustrate?",
+    "explanation": "The natural, built and sociopolitical environments interact to produce unequal water exposure and risk.",
+    "options": [
+      "A problem solved by measuring rainfall alone",
+      "An affordability problem with no quality issue",
+      "Interacting dimensions of drinking-water disparities",
+      "A purely natural problem unrelated to infrastructure"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l20-q014",
+    "type": "true_false",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "medium",
+    "question": "Passage of AB 685 automatically ensured safe, accessible and affordable water for every Californian.",
+    "explanation": "The lecture documents ongoing quality, accessibility and affordability problems years after passage.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l20-q015",
+    "type": "multiple_select",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "medium",
+    "question": "Which factors make small water systems vulnerable to climate change? Select all that apply.",
+    "explanation": "Limited sources, imported-water dependence and limited adaptive capacity can magnify drought vulnerability.",
+    "options": [
+      "Reliance on a single water source",
+      "Gaps in data and adaptive capacity",
+      "Guaranteed access to multiple independent backup sources",
+      "Dependence on imported water"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m03-l20-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "hard",
+    "question": "Two water systems have identical demand. One depends on a single drought-sensitive supply; the other has independent backup supplies. Which is more vulnerable to source failure?",
+    "explanation": "Multiple independent sources can provide redundancy; the single-source system has fewer options during shortages.",
+    "options": [
+      "The single-source system",
+      "The system with backup supplies",
+      "Neither can experience drought",
+      "Both must be equally vulnerable"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l20-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "medium",
+    "question": "How can mapping water supply networks support climate adaptation?",
+    "explanation": "Knowing supply connections helps identify shared vulnerabilities and potential shortages before they occur.",
+    "options": [
+      "Make drought impossible",
+      "Guarantee all water is affordable",
+      "Identify vulnerable systems and plan before shortages",
+      "Replace the need for water-quality monitoring"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l20-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 20: Human Right to Water (Water and Agriculture)",
+    "difficulty": "hard",
+    "question": "A system has one surface-water source and contaminated groundwater usable only when blended. Why might drought pose a serious risk?",
+    "explanation": "Loss of surface water can also prevent dilution of groundwater, limiting access to compliant drinking water.",
+    "options": [
+      "Blending is unrelated to surface-water availability",
+      "Groundwater quality necessarily improves during drought",
+      "One source guarantees resilience",
+      "Reduced surface supply can undermine both supply and blending"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l21-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "easy",
+    "question": "What does urban ecology study?",
+    "explanation": "Urban ecology examines how social and ecological relationships interact in cities, including the role of people.",
+    "options": [
+      "Interactions between social and ecological systems in cities",
+      "Only animals in untouched wilderness",
+      "Only city buildings and roads",
+      "Only global climate patterns"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l21-q002",
+    "type": "true_false",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "easy",
+    "question": "Humans are part of urban ecosystems rather than separate from them.",
+    "explanation": "People shape habitats, resources and species interactions while also experiencing their effects.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l21-q003",
+    "type": "multiple_choice",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "easy",
+    "question": "Why is the idea that all cities are biological deserts misleading?",
+    "explanation": "The lecture identifies more than 460 cities in biodiversity hotspots, so cities can contain important biodiversity.",
+    "options": [
+      "Many cities occur in biodiversity hotspots",
+      "Biodiversity is identical in every city",
+      "All urban habitats are equally suitable",
+      "Cities contain no native species"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l21-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "easy",
+    "question": "What is the luxury effect in urban ecology?",
+    "explanation": "It describes a positive association between wealth and species richness or biodiversity.",
+    "options": [
+      "Biodiversity tends to be positively associated with wealth",
+      "Species richness always decreases with wealth",
+      "Wealth has no relationship to vegetation",
+      "All neighborhoods have identical biodiversity"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l21-q005",
+    "type": "multiple_select",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "easy",
+    "question": "Which urban characteristics can influence wildlife? Select all that apply.",
+    "explanation": "Urban environments introduce physical hazards, pollution and novel resources that affect organisms.",
+    "options": [
+      "Novel food resources",
+      "Road density",
+      "The name of the city alone",
+      "Heavy metals and microplastics",
+      "Artificial light at night"
+    ],
+    "correct": [
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "espm15-m03-l21-q006",
+    "type": "matching",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "easy",
+    "question": "Match each urban habitat factor to its meaning.",
+    "explanation": "Size is available area, connectivity is movement among patches, and complexity is the variety of habitat features.",
+    "pairs": [
+      {
+        "term": "Habitat size",
+        "definition": "Amount of habitat available"
+      },
+      {
+        "term": "Connectivity",
+        "definition": "Ease of movement between habitat patches"
+      },
+      {
+        "term": "Complexity",
+        "definition": "Variety of habitat structures and resources"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l21-q007",
+    "type": "multiple_choice",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "medium",
+    "question": "A city builds green corridors between two isolated parks. Which habitat factor is directly improved?",
+    "explanation": "Corridors link patches and can allow organisms to move between them.",
+    "options": [
+      "Sampling effort only",
+      "Habitat complexity only",
+      "Connectivity",
+      "Urban temperature"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l21-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "medium",
+    "question": "A park adds native shrubs, trees and multiple vegetation layers without expanding its area. What primarily increases?",
+    "explanation": "Different vegetation layers offer more structures and resources, increasing habitat complexity.",
+    "options": [
+      "Habitat complexity",
+      "Habitat size",
+      "Road density",
+      "Distance between habitat patches"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l21-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "medium",
+    "question": "Which neighborhood pattern was associated with lower income in the lecture and midterm?",
+    "explanation": "The lecture contrasts less vegetation, more roads and pollution, and warmer temperatures with better-resourced areas.",
+    "options": [
+      "Less vegetation and warmer temperatures",
+      "More vegetation and cooler temperatures",
+      "Fewer roads and lower pollution",
+      "Identical vegetation in every neighborhood"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l21-q010",
+    "type": "multiple_choice",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "hard",
+    "question": "A wealthier neighborhood has more tree canopy and bird species. Which conclusion is justified?",
+    "explanation": "The pattern is consistent with the luxury effect, but a correlation alone does not establish that wealth directly caused every difference.",
+    "options": [
+      "Wealth alone determines every species distribution",
+      "The pattern disproves the role of habitat",
+      "The tree canopy must reduce bird richness",
+      "It is consistent with the luxury effect, without proving a single cause"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l21-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "medium",
+    "question": "Which finding qualifies the luxury effect in the lecture's cross-city comparison?",
+    "explanation": "Income-richness relationships vary by city; urbanization was a more robust predictor in the cited study.",
+    "options": [
+      "Species distributions are independent of urbanization",
+      "Income always predicts richness perfectly",
+      "Urbanization was a more robust predictor across cities",
+      "Every high-income neighborhood has fewer species"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l21-q012",
+    "type": "multiple_choice",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "medium",
+    "question": "How may historical housing discrimination influence present-day urban biodiversity?",
+    "explanation": "Unequal investment in land, vegetation and infrastructure shapes the resources and habitats available today.",
+    "options": [
+      "Historical housing policy affects only ocean currents",
+      "Housing discrimination directly changes Earth's rotation",
+      "Historical policies cannot affect present ecology",
+      "Past unequal investment can shape current habitat conditions"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l21-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "hard",
+    "question": "A wealthy neighborhood has 100 wildlife observations and a poorer neighborhood has 20. Why is it risky to conclude the wealthy site has five times as many species?",
+    "explanation": "Observation counts reflect both biodiversity and sampling effort; equalized effort is needed to make a stronger comparison.",
+    "options": [
+      "A larger observation count always proves greater richness",
+      "Each observation must represent a different species",
+      "Sampling effort may differ between neighborhoods",
+      "Species richness is measured only by income"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l21-q014",
+    "type": "multiple_choice",
+    "topic": "Lecture 21: Urban Ecology",
+    "difficulty": "medium",
+    "question": "Why can unequal biodiversity sampling create problems for public-health decisions?",
+    "explanation": "Under-sampled neighborhoods can have overlooked species or risks, as illustrated by the mosquito-sampling example.",
+    "options": [
+      "Public-health policy is unrelated to wildlife",
+      "Sampling automatically removes ecological inequality",
+      "Important habitats and risks may be missed",
+      "A lack of records proves a species is absent"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l22-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "easy",
+    "question": "What does access mean in access theory as presented in the lecture?",
+    "explanation": "Access is the practical ability to benefit from resources or rights, not merely formal permission.",
+    "options": [
+      "Legal ownership alone",
+      "The total amount of rainfall",
+      "The physical size of a resource",
+      "Ability to benefit from resources or rights"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l22-q002",
+    "type": "multiple_choice",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "medium",
+    "question": "A community has a legal right to safe water but lacks the money and infrastructure to obtain it. What does access theory illustrate?",
+    "explanation": "Formal rights can exist without the practical powers and resources needed to benefit from them.",
+    "options": [
+      "Access without any legal right",
+      "Rights without effective access",
+      "Equal distribution of power",
+      "A fully resolved environmental injustice"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l22-q003",
+    "type": "true_false",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "easy",
+    "question": "Access theory treats having a legal right and having the practical ability to benefit from it as identical.",
+    "explanation": "The lecture distinguishes bundles of rights from bundles of powers that enable access.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l22-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "easy",
+    "question": "What does critical race theory examine in the lecture's discussion of law and power?",
+    "explanation": "CRT examines how racial inequities can be embedded in institutions, law and assumptions treated as normal.",
+    "options": [
+      "Only the chemistry of pollutants",
+      "How racial inequities and power can be embedded in institutions",
+      "How race determines biological pollution tolerance",
+      "Only individual intentions unrelated to institutions"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l22-q005",
+    "type": "multiple_choice",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "medium",
+    "question": "Which example best illustrates an invisible assumption examined through critical race theory?",
+    "explanation": "A policy may appear neutral while relying on assumptions that overlook historically unequal opportunities and power.",
+    "options": [
+      "Classifying plants by leaf shape",
+      "Treating historically unequal housing access as if everyone started equally",
+      "Measuring nitrate in a water sample",
+      "Calculating the mean temperature of a city"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l22-q006",
+    "type": "matching",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "medium",
+    "question": "Match each pillar of critical environmental justice with its broad meaning.",
+    "explanation": "The four pillars consider intersecting social categories, institutional power, multiple scales and the indispensability of human and nonhuman life.",
+    "pairs": [
+      {
+        "term": "Expanded social categories",
+        "definition": "Consider multiple overlapping forms of inequality"
+      },
+      {
+        "term": "Entrenched power",
+        "definition": "Examine inequalities produced by institutions"
+      },
+      {
+        "term": "Multiscalar analysis",
+        "definition": "Connect local, regional and global processes"
+      },
+      {
+        "term": "Indispensability",
+        "definition": "Challenge treating groups or species as expendable"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l22-q007",
+    "type": "multiple_choice",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "medium",
+    "question": "An environmental justice study considers how race, income and disability interact in exposure to pollution. Which pillar is most directly illustrated?",
+    "explanation": "Expanding social categories helps examine how overlapping inequalities shape lived experiences.",
+    "options": [
+      "Ignoring social differences",
+      "Expanding social categories",
+      "Treating affected groups as expendable",
+      "Limiting analysis to a single scale"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l22-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "hard",
+    "question": "A study connects local exposure near a facility with global supply chains and national policies. Which critical environmental justice pillar is most directly illustrated?",
+    "explanation": "Multiscalar analysis connects environmental injustice across geographic and political scales.",
+    "options": [
+      "Multiscalar analysis",
+      "A single-site inventory",
+      "Biomagnification",
+      "Only individual behavior"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l22-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "easy",
+    "question": "What was redlining in the lecture's historical discussion?",
+    "explanation": "Redlining involved discriminatory grading and lending practices that restricted housing investment and mortgage access in particular neighborhoods.",
+    "options": [
+      "A method of measuring temperature",
+      "A policy of equal housing investment",
+      "Racially discriminatory housing and lending practices",
+      "A method of drawing watershed boundaries"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l22-q010",
+    "type": "multiple_choice",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "medium",
+    "question": "How can historical land grabs affect Indigenous communities?",
+    "explanation": "Dispossession can undermine access to ancestral lands, resources and the ability to exercise sovereignty.",
+    "options": [
+      "They always increase Indigenous control of land",
+      "They can remove land access and undermine sovereignty",
+      "They only affect short-term weather",
+      "They have no lasting effects on resources"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l22-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "easy",
+    "question": "What role did civil rights activism play in the environmental justice movement?",
+    "explanation": "Civil rights organizing helped bring attention to unequal environmental burdens and mobilize affected communities.",
+    "options": [
+      "It made environmental inequality irrelevant",
+      "It helped mobilize action against unequal environmental burdens",
+      "It ended every pollution problem immediately",
+      "It focused exclusively on ocean circulation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l22-q012",
+    "type": "multiple_choice",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "easy",
+    "question": "What is backcasting in the EJ futurism framework?",
+    "explanation": "Backcasting begins with a desired future and works backward to identify actions needed now.",
+    "options": [
+      "Start with a desired future and work backward",
+      "Study the past without planning actions",
+      "Choose actions without defining a goal",
+      "Predict the future by extending current trends only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l22-q013",
+    "type": "ordering",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "medium",
+    "question": "Order the backcasting planning process from its starting point.",
+    "explanation": "First define the desired outcome, then identify intermediate milestones and present actions.",
+    "items": [
+      "Define a desirable just future",
+      "Identify later intermediate milestones",
+      "Identify earlier intermediate milestones",
+      "Identify actions to take today"
+    ]
+  },
+  {
+    "id": "espm15-m03-l22-q014",
+    "type": "multiple_select",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "hard",
+    "question": "Which are environmental justice concerns raised by energy-intensive AI data centers and nuclear energy supply chains? Select all that apply.",
+    "explanation": "Data centers can strain energy and water resources; uranium mining and mineral extraction can distribute environmental burdens unevenly across places and communities.",
+    "options": [
+      "Automatic elimination of all environmental impacts",
+      "Data-center electricity demand and local costs",
+      "Unequal distribution of extraction burdens",
+      "Uranium mining impacts on affected communities",
+      "Water demands for cooling"
+    ],
+    "correct": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "espm15-m03-l22-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 22: Environmental Justice",
+    "difficulty": "easy",
+    "question": "What is EJ futurism in the lecture's framework?",
+    "explanation": "EJ futurism uses optimistic visioning and practical planning to work toward environmentally and socially just outcomes.",
+    "options": [
+      "Rejecting all long-term planning",
+      "Predicting the future without changing current practices",
+      "Analyzing pollution chemistry alone",
+      "Visioning and planning toward environmentally and socially just futures"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l23-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "easy",
+    "question": "What is the riparian zone's role in stream food webs?",
+    "explanation": "Vegetation and organisms along streambanks link aquatic and terrestrial food webs, including through leaf litter.",
+    "options": [
+      "It links terrestrial and aquatic food webs",
+      "It prevents all organic matter from entering streams",
+      "It is the deepest ocean layer",
+      "It eliminates photosynthesis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l23-q002",
+    "type": "matching",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "easy",
+    "question": "Match each stream food source to its meaning.",
+    "explanation": "Allochthonous material originates outside the stream, while autochthonous material is produced within it.",
+    "pairs": [
+      {
+        "term": "Allochthonous",
+        "definition": "Leaves falling into the stream from nearby trees"
+      },
+      {
+        "term": "Autochthonous",
+        "definition": "Algae growing within the stream"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l23-q003",
+    "type": "matching",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "easy",
+    "question": "Match each stream functional feeding group with its food or feeding action.",
+    "explanation": "Shredders break down coarse litter; grazers scrape algae; filtering collectors capture small suspended particles.",
+    "pairs": [
+      {
+        "term": "Shredders",
+        "definition": "Break down dead leaves"
+      },
+      {
+        "term": "Grazers",
+        "definition": "Scrape algae from rocks"
+      },
+      {
+        "term": "Filtering collectors",
+        "definition": "Capture small suspended food particles"
+      },
+      {
+        "term": "Predators",
+        "definition": "Consume other animals"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l23-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "medium",
+    "question": "In a shaded headwater stream receiving abundant leaf litter, which feeding group is particularly favored?",
+    "explanation": "Shredders use coarse particulate organic matter supplied by terrestrial vegetation.",
+    "options": [
+      "Grazers",
+      "Shredders",
+      "Only vertebrate predators",
+      "Only filter-feeding plankton"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m03-l23-q005",
+    "type": "multiple_choice",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "medium",
+    "question": "A shallow middle stream reach has an open canopy and abundant algae on rocks. Which group is expected to be especially common relative to headwaters and large rivers?",
+    "explanation": "Greater light promotes algal production, increasing food for grazers.",
+    "options": [
+      "Shredders",
+      "Organisms feeding exclusively on fallen leaves",
+      "Grazers",
+      "Only terrestrial decomposers"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l23-q006",
+    "type": "multiple_choice",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "medium",
+    "question": "Which feeding group becomes especially important in large downstream rivers with abundant fine suspended organic matter?",
+    "explanation": "Fine particles transported downstream are available to collectors.",
+    "options": [
+      "Collectors",
+      "Shredders feeding on intact leaves",
+      "Grazers feeding only on rocks",
+      "Terrestrial herbivores"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l23-q007",
+    "type": "matching",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "medium",
+    "question": "Match each river continuum region to its typical production-respiration relationship.",
+    "explanation": "Shaded headwaters and deep large rivers tend toward respiration greater than production; open middle reaches can have greater production.",
+    "pairs": [
+      {
+        "term": "Shaded headwaters",
+        "definition": "R > P because shading limits photosynthesis"
+      },
+      {
+        "term": "Open middle reaches",
+        "definition": "P > R because light supports algal production"
+      },
+      {
+        "term": "Large deep downstream rivers",
+        "definition": "R > P because depth limits light reaching the bottom"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l23-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "hard",
+    "question": "A shaded stream loses much of its canopy and light reaches the bottom. If other conditions permit algae to grow, what change is most likely?",
+    "explanation": "More light can increase within-stream production and favor algae-feeding grazers relative to leaf-dependent shredders.",
+    "options": [
+      "Less autochthonous production solely because light increases",
+      "A shift to only terrestrial food sources",
+      "More autochthonous production and greater food availability for grazers",
+      "Complete loss of all aquatic consumers"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l23-q009",
+    "type": "short_answer",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "easy",
+    "question": "What is the term for using organisms to assess ecological conditions?",
+    "explanation": "Biomonitoring uses organisms to assess ecological conditions, including effects of pollution over time.",
+    "acceptedAnswers": [
+      "biomonitoring",
+      "biological monitoring"
+    ]
+  },
+  {
+    "id": "espm15-m03-l23-q010",
+    "type": "multiple_choice",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "easy",
+    "question": "What are benthic macroinvertebrates?",
+    "explanation": "They are bottom-dwelling animals without backbones large enough to be seen with the naked eye.",
+    "options": [
+      "Large vertebrate fish in surface water",
+      "Plants growing only on land",
+      "Microscopic organisms in the atmosphere",
+      "Visible bottom-dwelling animals without backbones"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l23-q011",
+    "type": "multiple_select",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "easy",
+    "question": "Why are benthic macroinvertebrates useful in stream biomonitoring? Select all that apply.",
+    "explanation": "They offer diverse pollution tolerances and can reflect localized conditions over different periods of time.",
+    "options": [
+      "They can reflect local short- and long-term conditions",
+      "They are diverse",
+      "They have a range of pollution tolerances",
+      "Every species has exactly the same pollution tolerance"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "espm15-m03-l23-q012",
+    "type": "matching",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "easy",
+    "question": "Match each EPT taxonomic group with its common name.",
+    "explanation": "EPT stands for Ephemeroptera, Plecoptera and Trichoptera, groups generally sensitive to pollution.",
+    "pairs": [
+      {
+        "term": "Ephemeroptera",
+        "definition": "Mayflies"
+      },
+      {
+        "term": "Plecoptera",
+        "definition": "Stoneflies"
+      },
+      {
+        "term": "Trichoptera",
+        "definition": "Caddisflies"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m03-l23-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "medium",
+    "question": "A stream sample contains many sensitive mayfly and stonefly taxa along with caddisflies. What does this generally suggest?",
+    "explanation": "A diverse assemblage of pollution-sensitive EPT taxa is consistent with better ecological condition, though other factors also matter.",
+    "options": [
+      "Relatively good ecological condition",
+      "Severe pollution is certain",
+      "No information about ecological condition",
+      "Proof that every pollutant is absent"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l23-q014",
+    "type": "multiple_choice",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "medium",
+    "question": "A stream sample contains three distinct mayfly taxa, two stonefly taxa, one caddisfly taxon and four worm taxa. What is EPT richness?",
+    "explanation": "Count distinct taxa belonging to the three EPT orders: 3 + 2 + 1 = 6.",
+    "options": [
+      "10",
+      "4",
+      "3",
+      "6"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l23-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "hard",
+    "question": "A sample contains 12 EPT individuals and 48 other individuals. What percentage of individuals belong to EPT groups?",
+    "explanation": "The total is 60 individuals; 12 divided by 60 times 100 is 20%.",
+    "options": [
+      "80%",
+      "25%",
+      "12%",
+      "20%"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m03-l23-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "hard",
+    "question": "A sample has 10 individuals with tolerance score 2 and 30 with tolerance score 6. What is the Family Biotic Index?",
+    "explanation": "Compute the abundance-weighted mean: (10 × 2 + 30 × 6) ÷ 40 = 5.",
+    "options": [
+      "200",
+      "8",
+      "5",
+      "4"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m03-l23-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "medium",
+    "question": "A stream sample contains 15 mayflies of one species, 4 stoneflies of one species, and 7 worms of two species. What is total species richness?",
+    "explanation": "Richness counts distinct species, not individuals: 1 + 1 + 2 = 4.",
+    "options": [
+      "4",
+      "26",
+      "15",
+      "3"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m03-l23-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 23: Water Pollution and Monitoring",
+    "difficulty": "medium",
+    "question": "Two comparable streams have Family Biotic Index values of 2 and 8. Which indicates better water quality according to the index?",
+    "explanation": "Lower FBI values indicate a community with more pollution-sensitive organisms; higher values indicate more tolerant organisms.",
+    "options": [
+      "Neither value conveys tolerance information",
+      "The stream with FBI 2",
+      "Both must have identical water quality",
+      "The stream with FBI 8"
+    ],
+    "correct": 1
+  }
+]

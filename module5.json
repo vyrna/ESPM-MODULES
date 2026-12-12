@@ -1,0 +1,2050 @@
+[
+  {
+    "id": "espm15-m05-l32-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "easy",
+    "question": "A wetland is a transition between land and water. Which condition makes it a wetland?",
+    "explanation": "The water table is at or near the soil surface long enough to shape soils and plants. Permanent standing water is not necessary.",
+    "options": [
+      "Soil that never becomes saturated",
+      "Only annual rainfall matters",
+      "Water at or near the soil surface",
+      "Permanent deep ocean water"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l32-q002",
+    "type": "matching",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "easy",
+    "question": "Match the three key wetland features to their meanings.",
+    "explanation": "Wetland identification combines soil conditions, plant adaptations and the presence of water.",
+    "pairs": [
+      {
+        "term": "Hydric soils",
+        "definition": "Soils saturated long enough to develop low-oxygen conditions"
+      },
+      {
+        "term": "Hydrophytic plants",
+        "definition": "Plants adapted to flooding and low oxygen"
+      },
+      {
+        "term": "Hydrological regime",
+        "definition": "Timing and persistence of water"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l32-q003",
+    "type": "matching",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "easy",
+    "question": "Match the wetland type to its typical characteristics.",
+    "explanation": "Wetlands differ in vegetation, water sources and chemistry. Bogs and fens both accumulate peat but receive water differently.",
+    "pairs": [
+      {
+        "term": "Marsh",
+        "definition": "Frequently flooded, herbaceous plants"
+      },
+      {
+        "term": "Swamp",
+        "definition": "Trees or shrubs dominate"
+      },
+      {
+        "term": "Bog",
+        "definition": "Acidic, rain-fed peatland"
+      },
+      {
+        "term": "Fen",
+        "definition": "Groundwater-fed, less acidic peatland"
+      },
+      {
+        "term": "Mangrove",
+        "definition": "Salt-tolerant coastal trees"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l32-q004",
+    "type": "short_answer",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "easy",
+    "question": "Anaerobic means there is little or no what?",
+    "explanation": "When water fills soil pores, air is displaced. Oxygen becomes limited for roots and decomposers.",
+    "acceptedAnswers": [
+      "oxygen",
+      "O2",
+      "O₂"
+    ]
+  },
+  {
+    "id": "espm15-m05-l32-q005",
+    "type": "ordering",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "easy",
+    "question": "Arrange the steps that explain organic matter buildup in flooded wetland soil.",
+    "explanation": "Saturation limits oxygen, slowing decomposition so plant and animal material can accumulate.",
+    "items": [
+      "Water fills soil pores",
+      "Oxygen becomes limited",
+      "Decomposition slows",
+      "Organic matter accumulates"
+    ]
+  },
+  {
+    "id": "espm15-m05-l32-q006",
+    "type": "matching",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "easy",
+    "question": "Match each flooded-condition plant adaptation to its function.",
+    "explanation": "Both aerenchyma and adventitious roots help plants cope with limited oxygen, while aquatic plants can use dissolved carbon dioxide.",
+    "pairs": [
+      {
+        "term": "Aerenchyma",
+        "definition": "Air spaces that help move oxygen through tissues"
+      },
+      {
+        "term": "Adventitious roots",
+        "definition": "Roots that can grow above the low-oxygen zone"
+      },
+      {
+        "term": "Underwater photosynthesis",
+        "definition": "Uses dissolved CO2 to make organic matter"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l32-q007",
+    "type": "true_false",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "easy",
+    "question": "A tidal wetland can be flooded at high tide and exposed at low tide.",
+    "explanation": "Ocean tides repeatedly flood and drain coastal wetlands, affecting water depth and salinity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l32-q008",
+    "type": "matching",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "easy",
+    "question": "Match the mangrove salt adaptations shown in lecture to the plant group.",
+    "explanation": "Red mangrove root membranes help exclude salt while permitting water uptake; black and white mangroves can eliminate salt through their leaves.",
+    "pairs": [
+      {
+        "term": "Red mangroves",
+        "definition": "Exclude salt at the roots"
+      },
+      {
+        "term": "Black and white mangroves",
+        "definition": "Release salt through leaves"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l32-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "easy",
+    "question": "What are ecosystem services?",
+    "explanation": "They are benefits people obtain from ecosystem functions, such as food, flood protection and recreation.",
+    "options": [
+      "Benefits people obtain from ecosystems",
+      "Only services provided by governments",
+      "Only products sold for money",
+      "All processes that harm humans"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l32-q010",
+    "type": "matching",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "easy",
+    "question": "Match each wetland benefit to its ecosystem service category.",
+    "explanation": "Provisioning supplies goods, regulating controls environmental conditions, cultural provides nonmaterial benefits and supporting underpins ecosystem functioning.",
+    "pairs": [
+      {
+        "term": "Provisioning",
+        "definition": "Fish and other food"
+      },
+      {
+        "term": "Regulating",
+        "definition": "Floodwater absorption"
+      },
+      {
+        "term": "Cultural",
+        "definition": "Birdwatching and recreation"
+      },
+      {
+        "term": "Supporting",
+        "definition": "Nutrient cycling and soil formation"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l32-q011",
+    "type": "fill_blank",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "easy",
+    "question": "Carbon stored in coastal and marine ecosystems is called _____.",
+    "explanation": "Coastal ecosystems such as mangroves and tidal marshes store organic carbon in vegetation and sediments.",
+    "acceptedAnswers": [
+      "blue carbon",
+      "blue-carbon"
+    ]
+  },
+  {
+    "id": "espm15-m05-l32-q012",
+    "type": "multiple_choice",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "medium",
+    "question": "What does land subsidence mean in a drained peat wetland?",
+    "explanation": "When peat dries, oxygen allows faster decomposition and soil can compact. The land surface sinks as organic matter is lost.",
+    "options": [
+      "A decrease in land surface elevation",
+      "A rise in soil organic matter",
+      "A rise in land surface elevation",
+      "An increase in tidal elevation only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l32-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "medium",
+    "question": "A seasonal marsh is dry during a summer visit. Which observation best supports classifying it as a wetland?",
+    "explanation": "Wetlands do not need to be permanently flooded. Evidence of recurring saturation and adapted soils or plants is more informative than one dry-day observation.",
+    "options": [
+      "Only drought-adapted vegetation",
+      "A permanent lack of saturated soil",
+      "Hydric soils and flood-adapted plants",
+      "No evidence of water at any time"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l32-q014",
+    "type": "multiple_choice",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "medium",
+    "question": "After a peatland is drained for agriculture, which change is most likely to accelerate soil subsidence?",
+    "explanation": "Drainage exposes previously saturated organic matter to oxygen, promoting decomposition and loss of soil volume.",
+    "options": [
+      "Permanent saturation of soil pores",
+      "Faster aerobic decomposition of peat",
+      "Slower decomposition caused by oxygen shortage",
+      "Increased peat accumulation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l32-q015",
+    "type": "multiple_select",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "medium",
+    "question": "Which processes or conditions threaten existing wetlands? Select all that apply.",
+    "explanation": "Conversion, pollution and sea level rise can degrade or eliminate wetland habitat; native restoration generally supports it.",
+    "options": [
+      "Diking and infilling",
+      "Pollution",
+      "Restoring native wetland habitat",
+      "Saltwater intrusion from sea level rise"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m05-l32-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "medium",
+    "question": "Why should a tidal marsh restoration project include channels instead of creating only a smooth flat surface?",
+    "explanation": "Channels provide hydrological connectivity, sediment movement, plant establishment and aquatic habitat.",
+    "options": [
+      "Channels make every habitat identical",
+      "Channels eliminate all sediment deposition",
+      "Channels support water flow and juvenile fish habitat",
+      "Channels permanently stop tidal flooding"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l32-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "medium",
+    "question": "What is a key benefit of preserving mudflats next to a restored tidal marsh?",
+    "explanation": "Mudflats provide habitat and help dissipate wave energy at the open-water interface.",
+    "options": [
+      "They eliminate the need for native plants",
+      "They prevent every tide from entering",
+      "They increase soil oxidation everywhere",
+      "They provide habitat and reduce wave energy"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l32-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "hard",
+    "question": "A restored marsh is losing elevation relative to sea level. Which combination most directly helps it maintain elevation?",
+    "explanation": "Sediment deposition and peat accretion build soil, while erosion removes it. These processes determine whether elevation keeps pace with rising water.",
+    "options": [
+      "More erosion and less plant growth",
+      "Removing sediment-trapping vegetation",
+      "More sediment deposition and organic matter accretion",
+      "Faster peat decomposition and less sediment"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l32-q019",
+    "type": "multiple_choice",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "medium",
+    "question": "Why is a native upland buffer valuable beside a coastal wetland?",
+    "explanation": "An upland buffer creates a transition zone where wetlands may migrate as sea level rises, while increasing habitat diversity.",
+    "options": [
+      "It prevents all changes in ocean level",
+      "It replaces the need for wetland channels",
+      "It forces tidal water to remain offshore",
+      "It provides room for inland wetland migration"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l32-q020",
+    "type": "multiple_choice",
+    "topic": "Lecture 32: The Tidal and the City",
+    "difficulty": "medium",
+    "question": "An estuary receives less freshwater because of upstream withdrawals. Which change can follow?",
+    "explanation": "With less freshwater to dilute seawater, salinity may rise. This can change the distribution of wetland plants.",
+    "options": [
+      "Lower salinity in every tidal zone",
+      "Conversion of salt into organic carbon",
+      "No change in the salt balance",
+      "Higher estuary salinity"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l34-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "easy",
+    "question": "Why do plants need nitrogen?",
+    "explanation": "Nitrogen is part of chlorophyll and enzymes such as Rubisco, which help plants capture light and fix carbon.",
+    "options": [
+      "To build proteins and photosynthetic machinery",
+      "To make oxygen unnecessary",
+      "To eliminate the need for water",
+      "To replace sunlight as an energy source"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l34-q002",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "easy",
+    "question": "Nitrogen gas (N2) makes up about 78% of air. Why can't most plants directly use it?",
+    "explanation": "The strong triple bond in N2 is difficult to break. Plants generally depend on reactive nitrogen supplied by fixation and cycling.",
+    "options": [
+      "N2 is a toxic greenhouse gas",
+      "N2 is absent near plant roots",
+      "N2 has a very strong triple bond",
+      "N2 contains no nitrogen atoms"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l34-q003",
+    "type": "matching",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "easy",
+    "question": "Match the nitrogen formula to its name.",
+    "explanation": "Similar-looking formulas represent different compounds with different roles in soil and air.",
+    "pairs": [
+      {
+        "term": "N2",
+        "definition": "Nitrogen gas"
+      },
+      {
+        "term": "NH3",
+        "definition": "Ammonia"
+      },
+      {
+        "term": "NH4+",
+        "definition": "Ammonium"
+      },
+      {
+        "term": "NO3−",
+        "definition": "Nitrate"
+      },
+      {
+        "term": "N2O",
+        "definition": "Nitrous oxide"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l34-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "easy",
+    "question": "Reactive nitrogen (Nr) means nitrogen compounds other than N2. Which pair contains forms plants commonly take up?",
+    "explanation": "Ammonium and nitrate are reactive inorganic forms that roots can absorb.",
+    "options": [
+      "N2 and O2",
+      "CO2 and N2",
+      "NH4+ and NO3−",
+      "O3 and H2O"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l34-q005",
+    "type": "matching",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "easy",
+    "question": "Match each nitrogen-cycle process to what it does.",
+    "explanation": "Fixation brings nitrogen into reactive forms, mineralization releases ammonium, nitrification makes nitrate, and denitrification returns nitrogen to the atmosphere.",
+    "pairs": [
+      {
+        "term": "Nitrogen fixation",
+        "definition": "N2 becomes reactive nitrogen"
+      },
+      {
+        "term": "Mineralization",
+        "definition": "Organic nitrogen becomes ammonium"
+      },
+      {
+        "term": "Nitrification",
+        "definition": "Ammonium becomes nitrate"
+      },
+      {
+        "term": "Denitrification",
+        "definition": "Nitrate becomes nitrogen gases"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l34-q006",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "easy",
+    "question": "Which natural organisms can make atmospheric N2 available to other living things?",
+    "explanation": "Some microorganisms can break the N2 triple bond. Many live in association with legumes or other organisms.",
+    "options": [
+      "All plants without microbes",
+      "All animals",
+      "All fungi without exception",
+      "Nitrogen-fixing microorganisms"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l34-q007",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "easy",
+    "question": "What is the purpose of the Haber-Bosch process?",
+    "explanation": "Industrial fixation combines nitrogen and hydrogen to produce ammonia, a major starting material for synthetic fertilizers.",
+    "options": [
+      "Make ammonia from nitrogen and hydrogen",
+      "Remove nitrogen from crops",
+      "Turn nitrate into nitrogen gas in soil",
+      "Make glucose from carbon dioxide"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l34-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "easy",
+    "question": "In the Haber-Bosch reaction N2 + 3H2 → 2NH3, which compound is the product?",
+    "explanation": "The arrow points from reactants to products. NH3 is ammonia, the compound made by the reaction.",
+    "options": [
+      "NH3 (ammonia)",
+      "H2 (hydrogen gas)",
+      "N2 (nitrogen gas)",
+      "NO3− (nitrate)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l34-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "medium",
+    "question": "Haber-Bosch uses an iron catalyst, high temperature and high pressure. Why is this needed?",
+    "explanation": "N2 is unusually stable. Industrial reaction conditions and a catalyst make ammonia production feasible at useful rates.",
+    "options": [
+      "To prevent nitrogen from reacting",
+      "To overcome the difficulty of reacting N2",
+      "To convert ammonia into oxygen",
+      "To allow plants to absorb N2 directly"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l34-q010",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "easy",
+    "question": "What does crop yield measure?",
+    "explanation": "Yield describes production per unit of land. Increasing yield can increase total production without expanding farmland.",
+    "options": [
+      "Only the number of farmers",
+      "Total farmland area",
+      "The total amount of fertilizer sold",
+      "Crop production per unit area"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l34-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "easy",
+    "question": "Which nitrogen-containing gas is a potent greenhouse gas produced partly by soil microbes?",
+    "explanation": "N2O is nitrous oxide. NOx, in contrast, refers mainly to NO and NO2 and participates in smog chemistry.",
+    "options": [
+      "N2",
+      "N2O",
+      "NO3−",
+      "O2"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l34-q012",
+    "type": "matching",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "easy",
+    "question": "Match each nitrogen-related environmental term to its meaning.",
+    "explanation": "Nitrous oxide affects climate, nitrogen oxides participate in smog, and deposition moves reactive nitrogen from the air to surfaces.",
+    "pairs": [
+      {
+        "term": "N2O",
+        "definition": "Potent greenhouse gas"
+      },
+      {
+        "term": "NOx",
+        "definition": "Nitrogen oxides involved in photochemical smog"
+      },
+      {
+        "term": "Wet deposition",
+        "definition": "Nitrogen delivered by rain or snow"
+      },
+      {
+        "term": "Dry deposition",
+        "definition": "Nitrogen delivered as gases or particles"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l34-q013",
+    "type": "ordering",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "medium",
+    "question": "Arrange the steps of nutrient-driven eutrophication in a lake.",
+    "explanation": "Extra nutrients stimulate algal growth. When organic material decomposes, respiration consumes oxygen, potentially creating hypoxia.",
+    "items": [
+      "Fertilizer nutrients enter water",
+      "Algae grow rapidly",
+      "Algae die and are decomposed",
+      "Microbial respiration lowers dissolved oxygen"
+    ]
+  },
+  {
+    "id": "espm15-m05-l34-q014",
+    "type": "true_false",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "easy",
+    "question": "Reactive nitrogen emitted into the air can later reach ecosystems through nitrogen deposition.",
+    "explanation": "Reactive nitrogen emitted to the atmosphere can travel and later reach soil or water through rain, snow, gases or particles.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l34-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "medium",
+    "question": "Why can nitrogen limit ecosystem productivity even where the atmosphere contains abundant N2?",
+    "explanation": "The atmospheric stock is large, but only a small flux is converted into usable nitrogen. Availability, not total abundance, limits growth.",
+    "options": [
+      "All soil nitrogen is immediately usable",
+      "Plants require no nitrogen when sunlight is abundant",
+      "The atmospheric nitrogen stock is very small",
+      "Only a small fraction becomes biologically available"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l34-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "medium",
+    "question": "Which process converts soil nitrate into gases under low-oxygen conditions?",
+    "explanation": "Denitrification is favored when oxygen is limited. It can release N2 and intermediate gases such as N2O.",
+    "options": [
+      "Denitrification",
+      "Nitrification",
+      "Nitrogen fixation",
+      "Photosynthesis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l34-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "hard",
+    "question": "In N2 + 3H2 → 2NH3, how many hydrogen atoms are present on each side of the balanced equation?",
+    "explanation": "Three H2 molecules contain 3 × 2 = 6 H atoms; two NH3 molecules contain 2 × 3 = 6. Atoms are conserved.",
+    "options": [
+      "6",
+      "3",
+      "5",
+      "2"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l34-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "medium",
+    "question": "A farmer doubles crop yield while keeping harvested area constant. What happens to total crop production?",
+    "explanation": "Production = area × yield. With area unchanged and yield doubled, production doubles.",
+    "options": [
+      "It stays constant",
+      "It quadruples",
+      "It doubles",
+      "It halves"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l34-q019",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "hard",
+    "question": "A region increases cereal yield by a factor of 3 and harvested area by a factor of 1.1. By what factor does production increase?",
+    "explanation": "Multiply area by yield: 1.1 × 3 = 3.3. Yield improvement explains most of the production increase.",
+    "options": [
+      "4.1",
+      "2.9",
+      "1.1",
+      "3.3"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l34-q020",
+    "type": "multiple_select",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "medium",
+    "question": "Which are consequences of excessive reactive nitrogen from agriculture? Select all that apply.",
+    "explanation": "Excess nitrogen can escape to air and water, increasing N2O emissions, deposition and nutrient pollution.",
+    "options": [
+      "Nitrogen deposition on other ecosystems",
+      "Eutrophication",
+      "Permanent elimination of nitrogen limitation everywhere",
+      "Increased N2O emissions"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m05-l34-q021",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "medium",
+    "question": "Why can applying more nitrogen fertilizer increase atmospheric N2O?",
+    "explanation": "Extra reactive nitrogen provides more substrate for microbial nitrification and denitrification, which can release N2O.",
+    "options": [
+      "Plants produce N2O only during photosynthesis",
+      "Nitrogen fertilizer prevents microbial reactions",
+      "Fertilizer immediately turns all atmospheric N2 into N2O",
+      "Soil microbes process the extra nitrogen and release N2O"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l34-q022",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "medium",
+    "question": "A grassland receives nitrogen deposition for many years. Why might plant species richness decline?",
+    "explanation": "Fast-growing species can exploit added nitrogen and outcompete species adapted to nutrient-poor conditions.",
+    "options": [
+      "Nitrogen deposition removes all competition",
+      "Every species benefits equally forever",
+      "Plant species richness depends only on rainfall",
+      "A few competitive species become dominant"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l34-q023",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "hard",
+    "question": "In the lecture's grassland experiment, soil nitrate returned toward baseline after nitrogen addition stopped, but species richness remained low. What does this suggest?",
+    "explanation": "The ecological community did not simply retrace its earlier trajectory. This persistent change is consistent with hysteresis or a shift to an alternative stable state.",
+    "options": [
+      "The added nitrogen never affected the community",
+      "A persistent community shift can outlast the disturbance",
+      "The grassland had no competition",
+      "Species richness always recovers when nitrate falls"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l34-q024",
+    "type": "multiple_choice",
+    "topic": "Lecture 34: Nitrogen Cycle",
+    "difficulty": "medium",
+    "question": "A nitrogen-rich river enters a coastal estuary. Which condition indicates hypoxia rather than merely an algal bloom?",
+    "explanation": "Hypoxia means low dissolved oxygen. Nutrient-driven blooms can lead to oxygen depletion through decomposition.",
+    "options": [
+      "High dissolved oxygen",
+      "Very low dissolved oxygen",
+      "High algal abundance alone",
+      "High atmospheric N2 above the water"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l35-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "easy",
+    "question": "Pacific Chinook salmon are born in freshwater, grow in the ocean, then return to freshwater to reproduce. What is this life history called?",
+    "explanation": "Anadromy describes movement from freshwater to the ocean for growth and back to freshwater for breeding.",
+    "options": [
+      "Semelparity",
+      "Anadromy",
+      "Philopatry",
+      "Eutrophication"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l35-q002",
+    "type": "matching",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "easy",
+    "question": "Match each salmon life-history term to its meaning.",
+    "explanation": "The three terms describe migration between environments, reproductive frequency and return to the birthplace.",
+    "pairs": [
+      {
+        "term": "Anadromy",
+        "definition": "Freshwater breeding and ocean growth"
+      },
+      {
+        "term": "Semelparity",
+        "definition": "Reproduce once before dying"
+      },
+      {
+        "term": "Philopatry",
+        "definition": "Return to the natal area to breed"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l35-q003",
+    "type": "ordering",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "easy",
+    "question": "Starting with eggs, arrange the main stages of a Chinook salmon life cycle.",
+    "explanation": "Young salmon rear in freshwater before moving to the ocean. Adults migrate back to freshwater to spawn.",
+    "items": [
+      "Eggs in freshwater",
+      "Juvenile freshwater rearing",
+      "Ocean rearing",
+      "Adult breeding migration to freshwater",
+      "Spawning"
+    ]
+  },
+  {
+    "id": "espm15-m05-l35-q004",
+    "type": "matching",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "easy",
+    "question": "Match each of the 4-Hs of salmon decline to its meaning.",
+    "explanation": "The four human-related pressures affect survival, habitat access and population characteristics.",
+    "pairs": [
+      {
+        "term": "Harvest",
+        "definition": "Removal of too many fish"
+      },
+      {
+        "term": "Habitat",
+        "definition": "Degradation of living and breeding areas"
+      },
+      {
+        "term": "Hydroelectric and water operations",
+        "definition": "Dams and diversions obstruct or alter migration"
+      },
+      {
+        "term": "Hatcheries",
+        "definition": "Artificial production to compensate for habitat loss"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l35-q005",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "easy",
+    "question": "What does lateral connectivity mean for a river and its floodplain?",
+    "explanation": "Lateral means sideways. Rivers connected to adjacent floodplains allow fish to access seasonal habitat.",
+    "options": [
+      "Connection between a river and its floodplain",
+      "Connection between ocean basins",
+      "Connection from upstream to downstream only",
+      "Connection between fish generations only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l35-q006",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "easy",
+    "question": "What is the Yolo Bypass important for in salmon ecology?",
+    "explanation": "Seasonally inundated floodplain habitat can provide abundant food and suitable growing conditions for juveniles.",
+    "options": [
+      "A permanent ocean spawning ground",
+      "An artificial hatchery for adults",
+      "A dam that blocks all fish movement",
+      "A floodplain nursery for juvenile salmon"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l35-q007",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "easy",
+    "question": "What does longitudinal connectivity mean in a river?",
+    "explanation": "Longitudinal connectivity is movement along the length of the river, which is essential for migration.",
+    "options": [
+      "Connection between unrelated species",
+      "Connection between plants and soil nitrogen",
+      "Connection between upstream and downstream habitat",
+      "Connection between river and adjacent floodplain only"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l35-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "medium",
+    "question": "Why are dams particularly damaging to some spring-run Chinook populations?",
+    "explanation": "Dams cut off historic upstream spawning and rearing areas, including cold-water habitats important to spring-run fish.",
+    "options": [
+      "They create new ocean breeding grounds",
+      "They block access to upstream habitat",
+      "They eliminate all warm water downstream",
+      "They improve access to every historic stream"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l35-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "easy",
+    "question": "Why were mitigation hatcheries built in the Central Valley?",
+    "explanation": "Hatcheries artificially produce fish in an effort to compensate for losses caused by habitat alteration and dams.",
+    "options": [
+      "To eliminate migration",
+      "To compensate for lost natural production",
+      "To restore every river connection directly",
+      "To remove all salmon from the ocean"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l35-q010",
+    "type": "matching",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "easy",
+    "question": "Match the four Cs of salmon recovery to their meaning.",
+    "explanation": "Salmon need clean, cold, complex and connected waters throughout their life cycle.",
+    "pairs": [
+      {
+        "term": "Clean",
+        "definition": "Good water quality"
+      },
+      {
+        "term": "Cold",
+        "definition": "Suitable cool water temperatures"
+      },
+      {
+        "term": "Complex",
+        "definition": "Varied habitat and shelter"
+      },
+      {
+        "term": "Connected",
+        "definition": "Access between needed habitats"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l35-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "medium",
+    "question": "An adult Chinook returns to the particular stream where it hatched. Which term describes this behavior most specifically?",
+    "explanation": "Philopatry describes returning to the natal location. Anadromy describes the broader freshwater-ocean migration.",
+    "options": [
+      "Harvest",
+      "Anadromy",
+      "Philopatry",
+      "Semelparity"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l35-q012",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "medium",
+    "question": "A river is separated from its floodplain by levees. What ecological change is most directly expected?",
+    "explanation": "Levees reduce lateral connectivity, restricting juvenile fish access to productive floodplain habitat.",
+    "options": [
+      "Increased ocean rearing habitat",
+      "Increased longitudinal connectivity",
+      "Reduced lateral connectivity",
+      "Increased access to floodplains"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l35-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "medium",
+    "question": "Why did juvenile salmon in the Yolo Bypass grow faster than fish in the main Sacramento River in the lecture example?",
+    "explanation": "Seasonally flooded shallow habitat can be productive and provide abundant food, supporting faster growth.",
+    "options": [
+      "Floodplains prevent juvenile fish from feeding",
+      "Floodplains eliminate every predator permanently",
+      "Floodplains offer favorable feeding and growing conditions",
+      "Floodplains replace the ocean life stage"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l35-q014",
+    "type": "multiple_select",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "medium",
+    "question": "Which actions would improve connectivity for salmon? Select all that apply.",
+    "explanation": "River passage and floodplain access restore longitudinal and lateral connections. New barriers do the opposite.",
+    "options": [
+      "Isolate rivers behind new levees",
+      "Build an impassable dam",
+      "Remove or address barriers to upstream migration",
+      "Reconnect seasonal floodplains"
+    ],
+    "correct": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m05-l35-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "medium",
+    "question": "A dam cuts off access to historical spring-run spawning areas. Which of the 4-Hs is most directly involved?",
+    "explanation": "Hydroelectric and water operations include dams and diversions that restrict passage.",
+    "options": [
+      "Hatcheries",
+      "Hydroelectric and water operations",
+      "Philopatry",
+      "Harvest"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l35-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "hard",
+    "question": "Why might a large hatchery contribution to the fishery fail to restore the resilience of wild salmon populations?",
+    "explanation": "Artificial production does not restore habitat. Reduced diversity of traits or population responses can weaken the buffering effect of different populations.",
+    "options": [
+      "Wild salmon no longer depend on habitat variation",
+      "All hatchery fish reproduce repeatedly",
+      "High fish numbers need not restore wild habitat or life-history diversity",
+      "Hatchery fish automatically reopen blocked rivers"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l35-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "medium",
+    "question": "A recovery project restores shaded cold streams, side channels and passage around barriers. Which recovery framework does it implement?",
+    "explanation": "Shade can maintain cold water, varied channels create complexity, and passage supports connectivity; these are parts of the four Cs.",
+    "options": [
+      "The Haber-Bosch process",
+      "The 4-Hs of decline",
+      "The 4-Cs",
+      "The snow mass balance"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l35-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 35: California Salmon",
+    "difficulty": "medium",
+    "question": "Several salmon populations respond differently to changing ocean and freshwater conditions. Why is that useful for recovery?",
+    "explanation": "Variation in population dynamics can buffer the total stock: not every population declines at the same time.",
+    "options": [
+      "Variation prevents all mortality",
+      "All populations must decline together",
+      "Diverse populations can buffer overall declines",
+      "Variation eliminates the need for connected habitat"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l36-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "easy",
+    "question": "Why are snowy mountains described as natural water towers?",
+    "explanation": "Snow stores water during colder months and releases it as meltwater, supplying rivers and people downstream.",
+    "options": [
+      "They permanently trap all rainfall",
+      "They prevent runoff from reaching valleys",
+      "They store and release water seasonally",
+      "They create new water from sunlight"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l36-q002",
+    "type": "multiple_select",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "easy",
+    "question": "Which factors make mountain water towers vulnerable? Select all that apply.",
+    "explanation": "Vulnerability reflects both physical water availability and social conditions such as water management and competing demands.",
+    "options": [
+      "A guarantee of unlimited water",
+      "Climate change",
+      "Water stress",
+      "Governance and political tensions"
+    ],
+    "correct": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m05-l36-q003",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "easy",
+    "question": "According to the snow lecture, approximately what fraction of California's water comes from snowmelt runoff from the Sierra Nevada and Colorado River basin?",
+    "explanation": "The lecture gives approximately 75%, emphasizing dependence on mountain snow rather than a universal fixed annual fraction.",
+    "options": [
+      "25%",
+      "10%",
+      "100%",
+      "75%"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l36-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "easy",
+    "question": "Which surface usually has a higher albedo, fresh snow or dark exposed ground?",
+    "explanation": "Albedo measures the fraction of incoming sunlight reflected. Bright snow reflects more sunlight than dark ground.",
+    "options": [
+      "Neither reflects sunlight",
+      "Fresh snow",
+      "Both always reflect equally",
+      "Dark exposed ground"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l36-q005",
+    "type": "ordering",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "easy",
+    "question": "Arrange the stages of the positive snow-albedo feedback.",
+    "explanation": "Snow loss exposes darker surfaces that absorb more energy. This reinforces the initial warming.",
+    "items": [
+      "Initial warming",
+      "Snow cover decreases",
+      "Albedo decreases",
+      "More sunlight is absorbed",
+      "Additional warming"
+    ]
+  },
+  {
+    "id": "espm15-m05-l36-q006",
+    "type": "matching",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "easy",
+    "question": "Match the three key snowpack variables to their definitions.",
+    "explanation": "Snowfall is an input over time, snow depth is the thickness present, and SWE is the equivalent water depth stored in the snow.",
+    "pairs": [
+      {
+        "term": "Snowfall",
+        "definition": "Solid precipitation falling over a period"
+      },
+      {
+        "term": "Snow depth (ds)",
+        "definition": "Thickness of snow on the ground"
+      },
+      {
+        "term": "Snow water equivalent (SWE)",
+        "definition": "Depth of liquid water obtained by melting the snowpack"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l36-q007",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "easy",
+    "question": "Imagine melting a bucket of fluffy snow without losing water. Why is the resulting water layer shallower than the original snow?",
+    "explanation": "Snow contains air spaces and is less dense than liquid water. SWE is therefore usually smaller than snow depth.",
+    "options": [
+      "Snow has no water before melting",
+      "Liquid water expands to fill more space",
+      "Melting destroys water molecules",
+      "Snow is less dense than liquid water"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l36-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "medium",
+    "question": "Use SWE = snow depth × (snow density / water density). A snowpack is 100 cm deep and its density is 300 kg/m³; water density is 1000 kg/m³. What is SWE?",
+    "explanation": "The density ratio is 300/1000 = 0.3. Multiply 100 cm × 0.3 = 30 cm of water.",
+    "options": [
+      "3 cm",
+      "300 cm",
+      "30 cm",
+      "100 cm"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l36-q009",
+    "type": "matching",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "easy",
+    "question": "Match each snow season to its typical condition.",
+    "explanation": "SWE usually increases when snowfall exceeds losses and decreases when melt and other losses exceed snowfall.",
+    "pairs": [
+      {
+        "term": "Accumulation",
+        "definition": "Snowfall exceeds snow losses"
+      },
+      {
+        "term": "Ablation",
+        "definition": "Melt and other losses exceed snowfall"
+      },
+      {
+        "term": "Peak SWE",
+        "definition": "Maximum stored snow water in the season"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l36-q010",
+    "type": "true_false",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "easy",
+    "question": "Snow that settles and becomes more compact must lose SWE, even if it loses no water.",
+    "explanation": "Compaction reduces depth and increases density, but the quantity of water remains unchanged. SWE measures the stored water, not the thickness of the snow.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l36-q011",
+    "type": "matching",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "easy",
+    "question": "Match each method of estimating snow to its description.",
+    "explanation": "Ground observations sample specific locations, remote sensing observes larger areas and models simulate snow processes.",
+    "pairs": [
+      {
+        "term": "Ground observations",
+        "definition": "Snow pillows and snow courses"
+      },
+      {
+        "term": "Remote sensing",
+        "definition": "Satellite or airborne observations"
+      },
+      {
+        "term": "Models",
+        "definition": "Use physical equations to estimate accumulation and melt"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l36-q012",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "easy",
+    "question": "The rain-to-snow line is the elevation near which precipitation changes between rain and snow. How does warming generally shift it?",
+    "explanation": "With warmer air, a higher elevation is needed for cold enough conditions to support snow instead of rain.",
+    "options": [
+      "Downward",
+      "It always stays fixed",
+      "Upward",
+      "It disappears at every elevation"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l36-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "medium",
+    "question": "Two winter seasons receive similar total precipitation, but one is much warmer. Which is a likely difference in the warmer season?",
+    "explanation": "More precipitation can fall as rain rather than snow, reducing the amount of water stored for later melt.",
+    "options": [
+      "Less water stored as snow",
+      "Higher SWE regardless of precipitation phase",
+      "Later melt in every watershed",
+      "All precipitation becomes snow"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l36-q014",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "hard",
+    "question": "Site A has 60 cm of snow at 500 kg/m³. Site B has 100 cm at 200 kg/m³. Water density is 1000 kg/m³. Which site has greater SWE?",
+    "explanation": "Site A: 60 × 0.5 = 30 cm. Site B: 100 × 0.2 = 20 cm. The shallower but denser snowpack stores more water.",
+    "options": [
+      "Both have 20 cm of SWE",
+      "Site B (100 cm versus 60 cm)",
+      "Both have 30 cm of SWE",
+      "Site A (30 cm versus 20 cm)"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l36-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "hard",
+    "question": "A snowpack starts with 40 cm SWE. It receives 10 cm water equivalent of snowfall, loses 2 cm by evaporation and 13 cm by melt. What is its final SWE?",
+    "explanation": "Use the mass balance: 40 + 10 − 2 − 13 = 35 cm. All inputs and losses are given in water-equivalent units.",
+    "options": [
+      "35 cm",
+      "65 cm",
+      "55 cm",
+      "45 cm"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l36-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "medium",
+    "question": "Why can a satellite image showing snow-covered area be insufficient for estimating available water?",
+    "explanation": "A visible image can show where snow exists, but not necessarily its depth or density. Those are needed to estimate SWE.",
+    "options": [
+      "Snow-covered area alone does not reveal SWE",
+      "Snow cover is identical to snowfall",
+      "Visible images measure all stored water directly",
+      "Every snowpack has the same density"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l36-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "medium",
+    "question": "Why are mountain snow observations difficult to make using only ground stations?",
+    "explanation": "Mountain terrain, vegetation, access and cost limit observation coverage; snow varies greatly across space and time.",
+    "options": [
+      "Snow never varies between sites",
+      "Ground instruments cannot measure any snow",
+      "Measurements are sparse in complex terrain",
+      "Stations observe the whole mountain from one point"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l36-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "medium",
+    "question": "The Sierra Nevada slide shows a wide range of April 1 SWE volumes across years. What does this tell us?",
+    "explanation": "A long-term average does not guarantee any single year's water supply. Planning must account for large year-to-year variability.",
+    "options": [
+      "Snowmelt does not contribute to water supply",
+      "Snow water storage is highly variable between years",
+      "Snowfall only varies with latitude, not time",
+      "April 1 SWE is identical every year"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l36-q019",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "medium",
+    "question": "Why can earlier spring snowmelt create water shortages during summer?",
+    "explanation": "Water leaves the snowpack sooner, so less remains stored for release during the dry season when demand can be high.",
+    "options": [
+      "Earlier melt stops every river from flooding",
+      "Less delayed meltwater is available during dry months",
+      "Earlier melting creates extra water molecules",
+      "Early melt guarantees higher summer storage"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l36-q020",
+    "type": "multiple_choice",
+    "topic": "Lecture 36: California Snow",
+    "difficulty": "hard",
+    "question": "A watershed has a rising rain-to-snow line, reduced snow cover and increasing spring temperatures. Which combined outcome is most plausible?",
+    "explanation": "Less snow storage and earlier melt shift runoff timing, while reduced albedo increases solar absorption. More rain can also increase some flood risks.",
+    "options": [
+      "Earlier runoff and greater solar absorption",
+      "Later runoff and greater reflection",
+      "More snow storage and less solar absorption",
+      "No changes to runoff or energy balance"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l38-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "easy",
+    "question": "What is a food system?",
+    "explanation": "Food systems include production, processing, distribution, consumption and disposal, along with their environmental, social and economic connections.",
+    "options": [
+      "Only crops growing on farms",
+      "The connected activities that bring food from production to consumption and disposal",
+      "Only the transportation of imported food",
+      "Only food sold at grocery stores"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l38-q002",
+    "type": "ordering",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "easy",
+    "question": "Arrange a simplified food system from field to consumer and waste.",
+    "explanation": "The lecture's local food system follows growing, harvesting, packing, transporting, retailing, eating and disposal.",
+    "items": [
+      "Growing crops",
+      "Harvesting",
+      "Packing",
+      "Transporting",
+      "Retailing",
+      "Eating",
+      "Disposal"
+    ]
+  },
+  {
+    "id": "espm15-m05-l38-q003",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "easy",
+    "question": "According to the lecture's UN 2024 population projection, roughly how many additional people still need to be fed before global population peaks?",
+    "explanation": "The projection rises from about 8.2 billion in 2024 to 10.3 billion in the mid-2080s, an increase of about 2 billion.",
+    "options": [
+      "20 billion",
+      "200 million",
+      "2 billion",
+      "8 billion"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l38-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "easy",
+    "question": "Where is projected population growth concentrated according to the food systems lecture?",
+    "explanation": "The UN 2024 projection presented in class identifies Africa and South Asia as major centers of future growth.",
+    "options": [
+      "North America only",
+      "Antarctica and Oceania",
+      "Africa and South Asia",
+      "Western Europe only"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l38-q005",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "easy",
+    "question": "Which two changes can increase total crop production?",
+    "explanation": "Total production is the area farmed multiplied by yield per area, so either factor can raise output.",
+    "options": [
+      "Increase food waste or reduce yield",
+      "Farm more land or increase yield",
+      "Reduce area and reduce yield",
+      "Increase retail prices or transportation distance"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l38-q006",
+    "type": "matching",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "easy",
+    "question": "Match each agricultural land category to its typical use.",
+    "explanation": "Cropland generally supports cultivation, while rangeland often supports grazing on land less suitable for intensive crop cultivation.",
+    "pairs": [
+      {
+        "term": "Cropland",
+        "definition": "Land used to grow crops, often relatively fertile"
+      },
+      {
+        "term": "Rangeland",
+        "definition": "Often marginal land used for grazing livestock"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l38-q007",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "easy",
+    "question": "According to the lecture's 1980–2000 land conversion figure, where did most new agricultural land in tropical regions come from?",
+    "explanation": "The figure emphasizes forests, including disturbed forests. Expanding farmland can therefore sacrifice natural ecosystems.",
+    "options": [
+      "Glaciers",
+      "Forests",
+      "Urban parking lots",
+      "Existing paved highways"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l38-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "easy",
+    "question": "What is yield potential?",
+    "explanation": "Yield potential is the crop yield under ample water and nutrients, with pests and diseases controlled.",
+    "options": [
+      "Total farmland available worldwide",
+      "The smallest yield ever observed",
+      "Yield under favorable water, nutrient and pest-control conditions",
+      "The actual yield in every field"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l38-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "easy",
+    "question": "What is the exploitable yield gap in the lecture?",
+    "explanation": "It is the difference between potential and actual yield. A gap indicates room for improvement, although closing it can have costs.",
+    "options": [
+      "Actual yield plus potential yield",
+      "Area farmed minus land converted",
+      "Total yield divided by population",
+      "Yield potential minus actual yield"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l38-q010",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "medium",
+    "question": "A crop has a yield potential of 8 tonnes per hectare but actually produces 5. What is the yield gap?",
+    "explanation": "Subtract actual yield from potential: 8 − 5 = 3 tonnes per hectare.",
+    "options": [
+      "13 tonnes per hectare",
+      "5 tonnes per hectare",
+      "3 tonnes per hectare",
+      "8 tonnes per hectare"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l38-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "easy",
+    "question": "What was the Green Revolution in agriculture?",
+    "explanation": "Improved crop varieties and increased use of agricultural inputs such as synthetic fertilizer and pesticides raised crop yields.",
+    "options": [
+      "The replacement of all crop plants with wild species",
+      "A campaign solely about renewable electricity",
+      "Widespread adoption of higher-yield farming technologies and inputs",
+      "A transition away from all agriculture"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l38-q012",
+    "type": "matching",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "easy",
+    "question": "Match each crop improvement target to the process it helps improve.",
+    "explanation": "The lecture identifies photosynthesis, nitrogen assimilation, seed growth and drought tolerance as targets for improving crop potential.",
+    "pairs": [
+      {
+        "term": "Photosynthesis",
+        "definition": "Conversion of light energy into chemical energy"
+      },
+      {
+        "term": "Nitrogen assimilation",
+        "definition": "Incorporation of nitrogen into organic compounds"
+      },
+      {
+        "term": "Seed growth",
+        "definition": "Production of harvestable seed biomass"
+      },
+      {
+        "term": "Drought tolerance",
+        "definition": "Ability to cope with limited water"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l38-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "medium",
+    "question": "Why is land described as potentially arable not necessarily available for expanding agriculture?",
+    "explanation": "Land may be environmentally sensitive, steep, dry or needed for other purposes. Physical suitability does not guarantee sustainable availability.",
+    "options": [
+      "Environmental limits and competing land uses restrict expansion",
+      "All parks are intended for crop production",
+      "Land is available whenever there are no buildings",
+      "Every undeveloped hectare is fertile and available"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l38-q014",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "hard",
+    "question": "A farm harvests 20 hectares at 4 tonnes per hectare. It raises yield to 6 tonnes per hectare without expanding. How much additional crop is produced?",
+    "explanation": "Original output = 20 × 4 = 80 tonnes. New output = 20 × 6 = 120 tonnes. Difference = 40 tonnes.",
+    "options": [
+      "2 tonnes",
+      "80 tonnes",
+      "40 tonnes",
+      "120 tonnes"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l38-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "hard",
+    "question": "Farm A produces 6 tonnes per hectare out of a potential 9; Farm B produces 4 out of a potential 8. Which has the larger absolute yield gap?",
+    "explanation": "Farm A's gap is 9 − 6 = 3; Farm B's gap is 8 − 4 = 4 tonnes per hectare. Compare the differences, not the actual yields.",
+    "options": [
+      "Farm A, with a gap of 3 tonnes per hectare",
+      "Both gaps equal 2 tonnes per hectare",
+      "Farm A, because its actual yield is higher",
+      "Farm B, with a gap of 4 tonnes per hectare"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l38-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "medium",
+    "question": "Which statement best describes a similarity between genetic engineering and traditional plant breeding?",
+    "explanation": "Both change the genetic characteristics of organisms to obtain desired traits, though they differ in methods and possible gene combinations.",
+    "options": [
+      "Both require genes from unrelated species",
+      "Neither changes inherited traits",
+      "Both use only laboratory gene insertion",
+      "Both modify genetic traits of crops"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l38-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "medium",
+    "question": "How can genetic engineering differ from traditional plant breeding?",
+    "explanation": "Genetic engineering can directly introduce or modify genetic material and can create combinations that conventional crossing would not readily produce.",
+    "options": [
+      "It always requires natural cross-pollination",
+      "It changes only the amount of fertilizer used",
+      "It can introduce genes from very different species",
+      "It cannot alter plant traits"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l38-q018",
+    "type": "multiple_select",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "medium",
+    "question": "Which are potential benefits of genetically engineered crops discussed in lecture? Select all that apply.",
+    "explanation": "Crop engineering may improve nutritional content, growth or pest resistance, although benefits depend on the particular trait and crop.",
+    "options": [
+      "Guaranteed elimination of all ecological tradeoffs",
+      "Improved nutritional content",
+      "Resistance to target pests",
+      "Faster growth in some organisms"
+    ],
+    "correct": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m05-l38-q019",
+    "type": "multiple_select",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "medium",
+    "question": "Which are concerns about GMOs discussed in lecture? Select all that apply.",
+    "explanation": "Possible environmental effects, transfer of genes through cross-pollination and concentration of corporate control are concerns to evaluate, not inevitable outcomes.",
+    "options": [
+      "All genetically engineered food is automatically toxic",
+      "Potential effects on other organisms",
+      "Gene flow to other plants",
+      "Concentration of food production control"
+    ],
+    "correct": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m05-l38-q020",
+    "type": "multiple_select",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "medium",
+    "question": "Which changes could make more calories available for human consumption without growing more food? Select all that apply.",
+    "explanation": "Redirecting crops from feed and biofuels toward human food can avoid conversion losses, and reducing food waste keeps more existing food available.",
+    "options": [
+      "Reduce food waste",
+      "Increase the fraction of harvested food discarded",
+      "Redirect some animal-feed crops to direct human food",
+      "Redirect some biofuel crops to food"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m05-l38-q021",
+    "type": "multiple_choice",
+    "topic": "Lecture 38: Food Systems",
+    "difficulty": "medium",
+    "question": "Global food production per person can increase while hunger persists. Which explanation is most consistent with the lecture?",
+    "explanation": "Food insecurity involves affordability, access, distribution and waste as well as the amount produced.",
+    "options": [
+      "Food waste has no effect on availability",
+      "Food access and affordability remain unequal",
+      "Hunger occurs only when global yields fall",
+      "Higher production guarantees everyone access"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l39-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "easy",
+    "question": "What is a fire regime?",
+    "explanation": "A regime describes the characteristic patterns of fire over long periods, not just one fire event.",
+    "options": [
+      "A single wildfire's suppression cost",
+      "The number of firefighters on a crew",
+      "The temperature of one flame",
+      "The long-term pattern of fires in an ecosystem"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l39-q002",
+    "type": "matching",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "easy",
+    "question": "Match the five components of a fire regime to their meanings.",
+    "explanation": "The five components describe how often, when, how large and how damaging fires are, and how they interact with ecological processes.",
+    "pairs": [
+      {
+        "term": "Frequency",
+        "definition": "How often fire occurs, or mean return interval"
+      },
+      {
+        "term": "Seasonality",
+        "definition": "When during the year fires occur"
+      },
+      {
+        "term": "Size",
+        "definition": "Area affected by a fire"
+      },
+      {
+        "term": "Severity",
+        "definition": "Ecological effects of a fire"
+      },
+      {
+        "term": "Interactions",
+        "definition": "Relationships between fire and other processes"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l39-q003",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "easy",
+    "question": "What is a fire return interval?",
+    "explanation": "A return interval is the average time between fires at a location. A shorter interval means fire occurs more frequently.",
+    "options": [
+      "How long a single fire burns",
+      "The size of a burned area",
+      "Time between fires at a location",
+      "The heat released per second"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l39-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "easy",
+    "question": "What typically happens to the overstory (upper forest canopy) in a low-severity fire?",
+    "explanation": "Low-severity fires mostly kill small trees and cause relatively slight changes to the canopy of mature trees.",
+    "options": [
+      "All large trees are killed",
+      "It changes relatively little",
+      "It is replaced immediately by grass",
+      "It becomes entirely bare soil"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l39-q005",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "easy",
+    "question": "Which feature characterizes many historical frequent-fire Sierra Nevada mixed-conifer forests?",
+    "explanation": "The lecture describes frequent low-severity fires with intervals of roughly 5–30 years in many California forests.",
+    "options": [
+      "Permanent absence of fire",
+      "Frequent low-severity fire",
+      "A single fire every thousand years",
+      "Only rare stand-replacing fire"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l39-q006",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "easy",
+    "question": "What distinguishes a high-severity forest fire from a low-severity fire?",
+    "explanation": "High severity refers to substantial changes in forest structure, often involving major overstory mortality.",
+    "options": [
+      "Only removal of fallen leaves",
+      "Major changes to forest structure",
+      "Little change to the upper canopy",
+      "Always a shorter fire duration"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l39-q007",
+    "type": "matching",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "easy",
+    "question": "Match the conifer cone strategy to the fire regime it fits.",
+    "explanation": "Open cones release seed regularly, while some closed or serotinous cones release seed after heating. These strategies fit different fire regimes.",
+    "pairs": [
+      {
+        "term": "Open cones",
+        "definition": "Regular seed release in frequent low-severity fire forests"
+      },
+      {
+        "term": "Closed cones",
+        "definition": "Heat-triggered seed release after crown fires in some forests"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m05-l39-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "easy",
+    "question": "What are surface fuels in a forest?",
+    "explanation": "Surface fuels are combustible materials on or near the ground, such as litter, branches and fallen wood.",
+    "options": [
+      "Only living roots below ground",
+      "Combustible material on the forest floor",
+      "Only the tops of tall trees",
+      "Water stored in leaves"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l39-q009",
+    "type": "fill_blank",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "easy",
+    "question": "Vegetation that allows fire to climb from the ground into the forest canopy is called _____ fuels.",
+    "explanation": "Ladder fuels connect low vegetation to the canopy, allowing fire to move upward like a ladder.",
+    "acceptedAnswers": [
+      "ladder"
+    ]
+  },
+  {
+    "id": "espm15-m05-l39-q010",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "easy",
+    "question": "What is mechanical mastication as a fuel treatment?",
+    "explanation": "Mechanical equipment shreds or breaks up vegetation. It reduces standing and ladder fuels but can leave chopped material on the surface.",
+    "options": [
+      "Deliberately flooding the forest",
+      "Burning all overstory trees",
+      "Mechanical shredding of vegetation",
+      "Planting dense young trees"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l39-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "easy",
+    "question": "What is prescribed fire?",
+    "explanation": "Prescribed fire is a planned burn under specified conditions, commonly used at relatively low intensity to reduce fuels and restore frequent-fire forests.",
+    "options": [
+      "Any accidental wildfire",
+      "Removing all mature trees by logging",
+      "A policy of extinguishing every fire",
+      "A planned burn to meet management objectives"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l39-q012",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "easy",
+    "question": "What happened to tree density and fuel loading in many California mixed-conifer forests after long-term fire exclusion?",
+    "explanation": "Without recurring fire, shade-tolerant trees and fuels accumulated, making forests denser and often less resilient.",
+    "options": [
+      "Neither changed",
+      "Both decreased",
+      "Density increased but all fuels disappeared",
+      "Both increased"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l39-q013",
+    "type": "ordering",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "medium",
+    "question": "Arrange these historical developments in California fire management from earliest to latest.",
+    "explanation": "Indigenous burning long preceded colonization. Colonization disrupted cultural burning, organized fire suppression developed in the early twentieth century, and current restoration efforts seek to reintroduce beneficial fire.",
+    "items": [
+      "Long-standing Indigenous fire stewardship",
+      "Colonization and disruption of Indigenous burning in the late 1700s onward",
+      "Organized fire suppression in the early 1900s",
+      "Renewed emphasis on fuel reduction and beneficial fire"
+    ]
+  },
+  {
+    "id": "espm15-m05-l39-q014",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "hard",
+    "question": "The lecture's Rim Fire survey reports 19 trees per acre in 1911 and 224 in 2013. About how many times as dense was the surveyed forest in 2013?",
+    "explanation": "224 ÷ 19 ≈ 11.8, or about 12 times. This is a specific survey comparison, not the average for all California forests.",
+    "options": [
+      "4 times",
+      "12 times",
+      "205 times",
+      "2 times"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l39-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "medium",
+    "question": "The same survey shows total basal area rising from 59 to 248 square feet per acre. What does basal area describe?",
+    "explanation": "Basal area is the combined cross-sectional area of tree stems per land area. It is distinct from the count of trees and does not establish that each tree became larger.",
+    "options": [
+      "Combined tree stem cross-sectional area per acre",
+      "Area of the fire perimeter",
+      "Height of the tallest tree",
+      "Number of trees per acre"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m05-l39-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "medium",
+    "question": "Why can a large high-severity fire be a mismatch for a forest dominated by conifers with annually opening cones?",
+    "explanation": "High overstory mortality can eliminate living seed sources, and ordinary open cones do not provide the same heat-triggered canopy seed reserve as closed cones.",
+    "options": [
+      "It prevents any shrub growth after fire",
+      "It always stimulates abundant closed-cone seed release",
+      "It can kill seed-bearing trees and limit regeneration",
+      "Open cones require complete canopy destruction"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l39-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "medium",
+    "question": "A forest has heat-triggered closed cones and experiences a stand-replacing crown fire. Why can the cone strategy be advantageous?",
+    "explanation": "Heating can open the cones and release seeds after disturbance, enabling regeneration in suitable conditions.",
+    "options": [
+      "Fire makes seed dispersal unnecessary",
+      "Seeds can only be released before fire",
+      "Closed cones prevent all tree death",
+      "Fire can trigger seed release"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l39-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "medium",
+    "question": "Immediately after mastication, how can ladder fuels and surface fuels change?",
+    "explanation": "Shredding standing shrubs or small trees reduces vertical fuel continuity while transferring some material to the ground.",
+    "options": [
+      "Ladder fuels increase and surface fuels vanish",
+      "Ladder fuels decrease while surface debris may increase",
+      "No vegetation changes at all",
+      "Both disappear permanently"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l39-q019",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "medium",
+    "question": "Why are repeated fuel treatments useful rather than treating a forest only once?",
+    "explanation": "Vegetation regrows and dead material accumulates between treatments. Maintenance can keep fuels and stand structure closer to restoration goals.",
+    "options": [
+      "A single treatment stops all plant growth",
+      "Forest fuel loads never change after treatment",
+      "Fuels can accumulate again over time",
+      "Repeated treatments eliminate every future fire"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m05-l39-q020",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "medium",
+    "question": "After a low-intensity prescribed burn, what typically happens to surface fuels and small ladder fuels?",
+    "explanation": "Fire can consume litter and small vegetation, reducing surface fuel loads and vertical connections while retaining many mature trees.",
+    "options": [
+      "The entire canopy must be killed",
+      "Only underground bedrock is removed",
+      "Both must increase immediately",
+      "Both can decrease"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m05-l39-q021",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "hard",
+    "question": "At Blodgett Forest, shrubs returned and dead trees fell between prescribed burns. What does this show about fuel management?",
+    "explanation": "Fuel conditions change after treatments as vegetation responds and dead wood falls. Repeated burns can reduce fuels again and maintain a desired structure.",
+    "options": [
+      "One burn permanently eliminates surface fuels",
+      "Fuel reduction requires ongoing maintenance",
+      "Prescribed fire can never reduce fuel",
+      "All post-fire regrowth is undesirable"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m05-l39-q022",
+    "type": "multiple_choice",
+    "topic": "Lecture 39: Intro to Wildland Fire",
+    "difficulty": "medium",
+    "question": "Why does the lecture suggest integrating cultural burning into forest restoration?",
+    "explanation": "Indigenous fire stewardship historically contributed substantially to California burning. The lecture recommends returning beneficial fire, including cultural burning, to frequent-fire forests.",
+    "options": [
+      "It requires all fires to be stand-replacing",
+      "It replaces all restoration goals with acreage targets",
+      "It aims to exclude fire from every forest",
+      "It reconnects restoration with long-standing Indigenous fire stewardship"
+    ],
+    "correct": 3
+  }
+]

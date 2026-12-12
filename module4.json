@@ -1,0 +1,1979 @@
+[
+  {
+    "id": "espm15-m04-l25-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "easy",
+    "question": "Who made a physics-based estimate of how atmospheric CO2 could change Earth's climate in 1896?",
+    "explanation": "Arrhenius calculated how changing CO2 could alter temperatures, initially to understand ice ages.",
+    "options": [
+      "Svante Arrhenius",
+      "Guy Stewart Callendar",
+      "Roger Revelle",
+      "Charles Keeling"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l25-q002",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "easy",
+    "question": "What did Guy Stewart Callendar contribute in 1938?",
+    "explanation": "Callendar analyzed temperature records and argued that emissions were already warming Earth.",
+    "options": [
+      "Developed the Kaya identity",
+      "First calculated Earth's orbit",
+      "Discovered the Antarctic ozone hole",
+      "Linked observed warming to rising CO2 emissions"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l25-q003",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "easy",
+    "question": "What did Roger Revelle add to climate science?",
+    "explanation": "Revelle considered the atmosphere, ocean, biosphere and human carbon sources together, emphasizing that human activity transfers ancient stored carbon into the atmosphere and oceans.",
+    "options": [
+      "A more complete account of carbon reservoirs and fluxes",
+      "A theory that fossil fuels cannot affect climate",
+      "A model in which all CO2 stays in air forever",
+      "A model of polar ozone chemistry"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l25-q004",
+    "type": "matching",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "medium",
+    "question": "Match each climate scientist to his main contribution.",
+    "explanation": "The three contributions connect physical theory, observations and carbon-cycle dynamics.",
+    "pairs": [
+      {
+        "term": "Arrhenius",
+        "definition": "Physics-based CO2 warming estimates"
+      },
+      {
+        "term": "Callendar",
+        "definition": "Analysis of observed temperatures and fossil-fuel warming"
+      },
+      {
+        "term": "Revelle",
+        "definition": "Carbon-cycle pools and exchanges"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m04-l25-q005",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "medium",
+    "question": "What was a major limitation of Callendar's carbon-cycle model?",
+    "explanation": "Ocean and land uptake matter: not all emitted CO2 remains in the air.",
+    "options": [
+      "It used satellite temperature measurements",
+      "It assumed emitted carbon stayed permanently in the atmosphere",
+      "It assumed oceans absorbed all emissions",
+      "It ignored fossil fuels entirely"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l25-q006",
+    "type": "ordering",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "easy",
+    "question": "Put these contributions to climate science in historical order, earliest first.",
+    "explanation": "Theory came first, followed by temperature analysis and a broader carbon-cycle account.",
+    "items": [
+      "Arrhenius (1896) estimates CO2-related temperature changes",
+      "Callendar (1938) analyzes observed warming",
+      "Revelle (1956 in the lecture) examines carbon pools and fluxes"
+    ]
+  },
+  {
+    "id": "espm15-m04-l25-q007",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "easy",
+    "question": "What has generally happened to global annual CO2 emissions since 1960 in the lecture graph?",
+    "explanation": "Global emissions rose substantially, despite temporary interruptions.",
+    "options": [
+      "They have steadily fallen",
+      "They have increased",
+      "They fell to zero",
+      "They have remained constant"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l25-q008",
+    "type": "true_false",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "medium",
+    "question": "A temporary drop in emissions during an economic crisis proves that the long-term global emissions trend has reversed.",
+    "explanation": "A short dip can occur within a rising long-term trend; the lecture graph illustrates this with economic crises and COVID.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l25-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "easy",
+    "question": "Which fossil fuel contributes the most global CO2 emissions in the lecture's fuel comparison?",
+    "explanation": "Coal is the largest source in the graph, followed by oil and gas.",
+    "options": [
+      "Natural gas",
+      "Coal",
+      "Hydropower",
+      "Oil"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l25-q010",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "medium",
+    "question": "Which change helped reduce US CO2 emissions over the roughly two decades discussed in the course assessment?",
+    "explanation": "The uploaded assessment identifies the coal-to-gas shift as one contributor; it does not make natural gas emission-free.",
+    "options": [
+      "Replacing natural gas with coal",
+      "Increasing carbon intensity of energy",
+      "Replacing some coal with less carbon-intensive natural gas",
+      "Stopping all fossil-fuel use"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l25-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "easy",
+    "question": "What does annual CO2 emissions measure?",
+    "explanation": "Annual emissions are a flow over a specified year, not an accumulated total.",
+    "options": [
+      "Total emitted throughout history",
+      "Amount emitted per person over a lifetime",
+      "Average atmospheric CO2 concentration",
+      "Amount emitted in one year"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l25-q012",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "easy",
+    "question": "What does per-capita annual CO2 emissions mean?",
+    "explanation": "Per capita means per person; dividing by population allows comparisons across different population sizes.",
+    "options": [
+      "Annual emissions multiplied by population",
+      "Annual emissions divided by population",
+      "Atmospheric CO2 divided by land area",
+      "Historical emissions divided by GDP"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l25-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "medium",
+    "question": "According to the country graphs shown in the lecture, which comparison is correct near the end of the plotted period?",
+    "explanation": "A larger population can produce a larger national total even with lower emissions per person.",
+    "options": [
+      "China has higher per-person emissions but lower total emissions",
+      "The US has higher annual total and per-person emissions",
+      "China has higher annual total emissions; the US has higher per-person emissions",
+      "Both countries have identical emissions by both measures"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l25-q014",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "medium",
+    "question": "The lecture's historical cumulative emissions graph ends in 2022. Which country has contributed more cumulative CO2 over that historical period, despite the other having higher recent annual emissions?",
+    "explanation": "The United States has a longer history of large industrial emissions. China leads in recent annual totals, but cumulative emissions add up across many years.",
+    "options": [
+      "United States",
+      "Both contributed exactly the same",
+      "The graph shows no historical emissions",
+      "China"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l25-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "hard",
+    "question": "Country A emitted 5 units each year for 20 years. Country B emitted 8 units each year for 10 years. Which has greater cumulative emissions?",
+    "explanation": "Multiply each annual rate by its duration: 5 × 20 = 100 and 8 × 10 = 80. The higher annual rate need not mean higher historical total.",
+    "options": [
+      "Country B: 160 units versus 50",
+      "They both emitted 80 units",
+      "Country A: 100 units versus 80",
+      "Country B: 100 units versus 80"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l25-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "easy",
+    "question": "What does the lecture identify as the key predictor of long-term CO2-driven warming?",
+    "explanation": "Warming scales approximately with the total amount of CO2 emitted over time.",
+    "options": [
+      "Only the latest year's emissions",
+      "Cumulative CO2 emissions",
+      "Only population size",
+      "Only the annual growth rate of GDP"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l25-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "medium",
+    "question": "If global net CO2 emissions fall by half but remain positive, what happens to cumulative emissions?",
+    "explanation": "Positive net emissions still add to the cumulative total, so CO2-driven warming is expected to continue.",
+    "options": [
+      "They keep increasing, but more slowly",
+      "They immediately decrease",
+      "They become zero",
+      "They stay constant"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l25-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "hard",
+    "question": "The lecture's future-emissions model projects growing population and GDP per person but declining carbon intensity. If these changes stabilize emissions at a positive level, what happens to CO2-driven warming?",
+    "explanation": "Lower carbon intensity can offset population and GDP growth without reaching net-zero CO2. Stable positive annual emissions still increase the cumulative total.",
+    "options": [
+      "It reverses immediately",
+      "It becomes unrelated to emissions",
+      "It stops because annual emissions are stable",
+      "It continues because cumulative emissions keep growing"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l25-q019",
+    "type": "matching",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "easy",
+    "question": "Match each factor in the lecture's Kaya identity to its meaning.",
+    "explanation": "Multiplying population, output per person and emissions per unit output gives total emissions.",
+    "pairs": [
+      {
+        "term": "P",
+        "definition": "Population"
+      },
+      {
+        "term": "GDP per capita",
+        "definition": "Economic output per person"
+      },
+      {
+        "term": "F",
+        "definition": "CO2 emissions per unit of GDP"
+      },
+      {
+        "term": "E",
+        "definition": "Total CO2 emissions"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m04-l25-q020",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "easy",
+    "question": "Which equation matches the simplified Kaya identity from lecture?",
+    "explanation": "The three factors multiply. Their units cancel to give total emissions over the period used.",
+    "options": [
+      "Emissions = carbon intensity ÷ population",
+      "Emissions = population + GDP per person + carbon intensity",
+      "Emissions = population ÷ GDP per person",
+      "Emissions = population × GDP per person × carbon intensity"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l25-q021",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "medium",
+    "question": "What does a decline in carbon intensity mean?",
+    "explanation": "Carbon intensity measures emissions per unit of GDP, not the total amount emitted.",
+    "options": [
+      "Total CO2 emissions must be zero",
+      "Fewer people are alive",
+      "Less CO2 is emitted per unit of economic output",
+      "GDP must be declining"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l25-q022",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "hard",
+    "question": "Population is 10 million, annual GDP per person is $20,000, and intensity is 0.2 kg CO2 per dollar. What are annual emissions?",
+    "explanation": "10,000,000 × 20,000 × 0.2 = 40,000,000,000 kg CO2 per year.",
+    "options": [
+      "100 million kg CO2",
+      "40 billion kg CO2",
+      "200 billion kg CO2",
+      "4 billion kg CO2"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l25-q023",
+    "type": "multiple_choice",
+    "topic": "Lecture 25: Fundamentals of Climate Change",
+    "difficulty": "hard",
+    "question": "Population stays constant, GDP per person doubles, and carbon intensity is halved. What happens to total emissions in the Kaya identity?",
+    "explanation": "The multipliers cancel: 1 × 2 × 0.5 = 1. Cleaner production offsets economic growth in this example.",
+    "options": [
+      "They quadruple",
+      "They double",
+      "They stay the same",
+      "They halve"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l26-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "easy",
+    "question": "What is climate variability?",
+    "explanation": "Variability includes natural swings from year to year, even when the long-term trend is warming.",
+    "options": [
+      "A permanent rise in temperature every day",
+      "Shorter-term fluctuations around a longer-term climate pattern",
+      "Only human-caused emissions",
+      "The average temperature of a single city"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l26-q002",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "medium",
+    "question": "A cooler year occurs during a century-long warming trend. What does this show?",
+    "explanation": "One year does not determine a long-term trend. The two time scales coexist.",
+    "options": [
+      "Greenhouse gases no longer affect climate",
+      "Short-term variability can occur alongside climate change",
+      "Long-term warming has ended",
+      "Global climate must cool for the next century"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l26-q003",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "easy",
+    "question": "How do major volcanic eruptions generally affect global temperature for the following few years?",
+    "explanation": "Particles injected high into the atmosphere reflect sunlight and can cool Earth for roughly two to three years.",
+    "options": [
+      "Permanent warming",
+      "No possible change",
+      "Permanent cooling",
+      "Temporary cooling"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l26-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "easy",
+    "question": "Which event involves unusually warm sea surface temperatures in the eastern equatorial Pacific?",
+    "explanation": "El Niño is a natural ocean-atmosphere oscillation that changes temperatures and precipitation.",
+    "options": [
+      "El Niño",
+      "La Niña",
+      "Polar amplification",
+      "Thermal expansion"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l26-q005",
+    "type": "multiple_select",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "easy",
+    "question": "Select the natural sources of short-term climate variability discussed in this lecture.",
+    "explanation": "Volcanoes and El Niño generate short-term fluctuations, unlike the persistent forcing from accumulating human CO2.",
+    "options": [
+      "Long-term fossil-fuel emissions",
+      "Major volcanic eruptions",
+      "Industrial CO2 accumulation",
+      "El Niño"
+    ],
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m04-l26-q006",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "easy",
+    "question": "What does polar amplification describe?",
+    "explanation": "High latitudes, especially the Arctic, can warm much more than the global average.",
+    "options": [
+      "Uniform warming everywhere",
+      "Greater warming at high latitudes than the global average",
+      "Greater warming only at the equator",
+      "Cooling caused by melting ice"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l26-q007",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "medium",
+    "question": "Why does melting snow and ice amplify Arctic warming?",
+    "explanation": "Snow and ice reflect much sunlight. Exposing darker land or ocean lowers albedo and increases energy absorption.",
+    "options": [
+      "Darker surfaces absorb more sunlight",
+      "Melting removes CO2 from the atmosphere",
+      "Darker surfaces reflect more sunlight",
+      "Melting increases albedo"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l26-q008",
+    "type": "ordering",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "medium",
+    "question": "Arrange the ice-albedo positive feedback beginning with warming.",
+    "explanation": "The final warming reinforces the initial change, creating a positive feedback.",
+    "items": [
+      "Initial warming",
+      "Snow and ice melt",
+      "Surface albedo decreases",
+      "More solar energy is absorbed",
+      "Additional warming"
+    ]
+  },
+  {
+    "id": "espm15-m04-l26-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "medium",
+    "question": "Besides albedo, which heat-transfer change is emphasized in the lecture's explanation of high-latitude warming?",
+    "explanation": "The lecture highlights sensible heat transfer when evaporation is limited, helping balance increased net longwave radiation.",
+    "options": [
+      "Increased evaporation everywhere in polar winter",
+      "Increased annual solar input at the poles",
+      "Reduced heat exchange between surface and air to zero",
+      "Enhanced sensible heat flux, especially in winter"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l26-q010",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "easy",
+    "question": "In a temperature distribution, what does shifting the mean toward warmer values usually do to hot extremes?",
+    "explanation": "More of the distribution lies above a fixed hot-temperature threshold after the mean shifts right.",
+    "options": [
+      "Makes hot extremes disappear",
+      "Makes all days the same temperature",
+      "Makes hot extremes less frequent",
+      "Makes hot extremes more frequent"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l26-q011",
+    "type": "true_false",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "easy",
+    "question": "Cold extremes can still occur in a warming climate.",
+    "explanation": "Warming changes probabilities; it does not eliminate every unusually cold weather event.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l26-q012",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "hard",
+    "question": "A hot event occurred on 0.1% of days in an earlier climate and on 9% in a later climate. How many times as frequent is it?",
+    "explanation": "Divide 9% by 0.1% = 90. The lecture's example uses less than 0.1%, yielding approximately a hundredfold increase.",
+    "options": [
+      "900 times",
+      "0.9 times",
+      "90 times",
+      "9 times"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l26-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "medium",
+    "question": "A region's average temperature rises while its temperature distribution keeps the same shape. What happens to the frequency below a fixed old cold threshold?",
+    "explanation": "A rightward shift puts less probability below the original cold threshold.",
+    "options": [
+      "It remains exactly unchanged",
+      "It becomes 100%",
+      "It necessarily increases",
+      "It generally decreases"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l26-q014",
+    "type": "multiple_select",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "easy",
+    "question": "Select the two main contributors to global mean sea-level rise.",
+    "explanation": "Warming water expands and land ice adds water to the ocean. Floating ice already displaces water.",
+    "options": [
+      "Melting floating sea ice as the main source",
+      "Increased salinity alone",
+      "Melting land-based glaciers and ice sheets",
+      "Thermal expansion of seawater"
+    ],
+    "correct": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m04-l26-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "easy",
+    "question": "What is thermal expansion of seawater?",
+    "explanation": "Warming typically increases seawater volume, raising sea level without requiring additional water mass.",
+    "options": [
+      "Water occupies more volume as it warms",
+      "Water becomes ice as it warms",
+      "Ocean water loses all mass when warmed",
+      "Water volume decreases as it warms"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l26-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "medium",
+    "question": "Equal masses of Greenland land ice and floating Arctic sea ice melt. Which causes more direct sea-level rise?",
+    "explanation": "Land ice adds water that was not already in the ocean. Floating ice already displaces nearly its own weight of water.",
+    "options": [
+      "Floating Arctic sea ice",
+      "Neither contributes",
+      "Greenland land ice",
+      "Both equally"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l26-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "medium",
+    "question": "Why can rising sea level worsen coastal flooding during storms?",
+    "explanation": "A higher starting sea level means the same surge can reach farther inland.",
+    "options": [
+      "Sea-level rise prevents waves from forming",
+      "Storm surges start from a higher baseline sea level",
+      "Coastlines automatically rise equally",
+      "Warmer water always eliminates storm surge"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l26-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "medium",
+    "question": "How is condensation related to the energy of storms?",
+    "explanation": "Evaporation transfers latent energy into vapor; condensation releases it, helping fuel storms.",
+    "options": [
+      "It releases latent heat into the atmosphere",
+      "It prevents evaporation from occurring",
+      "It permanently stores all heat in ice",
+      "It removes energy from the atmosphere during cloud formation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l26-q019",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "medium",
+    "question": "What circulation change is expected with global warming in the lecture?",
+    "explanation": "Poleward expansion shifts the descending, dry branches toward higher latitudes.",
+    "options": [
+      "Hadley cells expand poleward",
+      "The direction of Earth's rotation reverses",
+      "Hadley cells disappear immediately",
+      "Hadley cells contract entirely to the equator"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l26-q020",
+    "type": "multiple_choice",
+    "topic": "Lecture 26: Impacts of Climate Change",
+    "difficulty": "hard",
+    "question": "How can poleward Hadley-cell expansion contribute to drought in California and similar regions?",
+    "explanation": "Descending air warms and suppresses condensation. A poleward shift can expand subtropical dry conditions, although local rainfall has other influences.",
+    "options": [
+      "Moist rising equatorial air moves directly over every desert",
+      "Descending dry air extends into regions farther from the equator",
+      "The ocean stops evaporating",
+      "The polar cells generate permanent rainfall there"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l27-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "easy",
+    "question": "What is a sustainability transition?",
+    "explanation": "Transitions involve technology, institutions, infrastructure and social practices together.",
+    "options": [
+      "A change only in global temperature",
+      "A temporary decrease in daily electricity demand",
+      "Replacing a single product without broader change",
+      "A shift from one socio-technical system to another more sustainable one"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l27-q002",
+    "type": "multiple_choice",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "medium",
+    "question": "Why does the lecture use China’s electric vehicles and Kenya’s renewable electricity as examples?",
+    "explanation": "China’s EV industry expanded through national, provincial and firm-level action; Kenya illustrates adoption of renewable energy and electric transport despite infrastructure challenges.",
+    "options": [
+      "They show technology adoption never needs policy",
+      "They show cleaner alternatives scaling in different national contexts",
+      "They show fossil fuels are required before clean technologies can be adopted",
+      "They show sustainability transitions only happen in wealthy countries"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l27-q003",
+    "type": "ordering",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "easy",
+    "question": "Order the lecture's transition phases from early development to system-wide change.",
+    "explanation": "A transition begins with learning, gains users, spreads and eventually reshapes the system.",
+    "items": [
+      "Experimentation",
+      "Stabilization",
+      "Diffusion and disruption",
+      "Reconfiguration"
+    ]
+  },
+  {
+    "id": "espm15-m04-l27-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "easy",
+    "question": "What does an S-curve of technology adoption typically show?",
+    "explanation": "Adoption accelerates as technologies improve and spread, then slows as the market becomes saturated.",
+    "options": [
+      "Constant adoption at the same speed forever",
+      "Rapid initial decline followed by extinction",
+      "A straight line of falling emissions",
+      "Slow initial adoption, rapid growth, then slowing near saturation"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l27-q005",
+    "type": "multiple_choice",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "easy",
+    "question": "What is Wright's Law?",
+    "explanation": "Learning curves link accumulated production experience with falling unit costs, rather than simply the passage of time.",
+    "options": [
+      "Production doubles every year",
+      "Costs fall by a fixed dollar amount every year",
+      "Costs fall by a fixed percentage with each doubling of cumulative production",
+      "Carbon emissions double with each technology improvement"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l27-q006",
+    "type": "multiple_choice",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "hard",
+    "question": "A solar technology costs $100 per unit. Its learning rate is 20% per doubling of cumulative production. What is its cost after two doublings?",
+    "explanation": "Each doubling multiplies the current cost by 0.8. $100 × 0.8 × 0.8 = $64.",
+    "options": [
+      "$40",
+      "$64",
+      "$60",
+      "$80"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l27-q007",
+    "type": "matching",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "easy",
+    "question": "Match each learning mechanism to an example.",
+    "explanation": "Experience, scale and new knowledge all contribute to cheaper technologies.",
+    "pairs": [
+      {
+        "term": "Learning-by-doing",
+        "definition": "Workers improve through repeated production"
+      },
+      {
+        "term": "Learning-by-scaling",
+        "definition": "Larger factories reduce unit costs"
+      },
+      {
+        "term": "Learning-by-researching",
+        "definition": "Research discovers more effective technology"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m04-l27-q008",
+    "type": "multiple_select",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "easy",
+    "question": "Select sectors the lecture says need decarbonization.",
+    "explanation": "Sustainability transitions extend across the economy, not only electricity generation.",
+    "options": [
+      "Buildings",
+      "Energy production",
+      "Only changes to electricity are needed",
+      "Transportation",
+      "Food and agriculture"
+    ],
+    "correct": [
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "espm15-m04-l27-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "medium",
+    "question": "Why can declining battery prices accelerate electric vehicle adoption?",
+    "explanation": "Adoption and cost declines can reinforce each other in a positive feedback loop.",
+    "options": [
+      "Lower prices necessarily increase fossil-fuel use",
+      "Lower costs make vehicles more attractive, increasing production and further learning",
+      "Declining prices stop all investment",
+      "Lower costs prevent manufacturers from improving"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l27-q010",
+    "type": "multiple_choice",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "medium",
+    "question": "What is an incumbent block in a sustainability transition?",
+    "explanation": "Incumbents may benefit from existing systems and use political or economic power to slow change.",
+    "options": [
+      "Consumers choosing lower-carbon alternatives",
+      "Workers receiving retraining",
+      "New firms testing technologies in protected niches",
+      "Established firms resisting changes that threaten existing investments"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l27-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "medium",
+    "question": "Which action illustrates a delay strategy from the lecture?",
+    "explanation": "Delay can appear supportive while blocking concrete changes needed now.",
+    "options": [
+      "Supporting worker retraining",
+      "Building renewable infrastructure",
+      "Making distant net-zero promises while lobbying against near-term policies",
+      "Funding effective near-term emissions cuts"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l27-q012",
+    "type": "matching",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "medium",
+    "question": "Match each asset category with an example from the lecture.",
+    "explanation": "Owners of these assets face different incentives as climate change and climate policy evolve.",
+    "pairs": [
+      {
+        "term": "Climate-forcing asset",
+        "definition": "Coal plant"
+      },
+      {
+        "term": "Climate-vulnerable asset",
+        "definition": "Coastal home exposed to sea-level rise"
+      },
+      {
+        "term": "Green asset",
+        "definition": "Solar farm"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m04-l27-q013",
+    "type": "matching",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "medium",
+    "question": "Match these actors or policy strategies to examples of advancing a sustainability transition.",
+    "explanation": "Transitions need alternatives to be built and obstacles removed, with coordinated action across government, firms and communities.",
+    "pairs": [
+      {
+        "term": "Block policy",
+        "definition": "Remove fossil-fuel subsidies"
+      },
+      {
+        "term": "Build policy",
+        "definition": "Fund clean-energy infrastructure"
+      },
+      {
+        "term": "Business innovation",
+        "definition": "Scale lower-carbon products"
+      },
+      {
+        "term": "Community coalitions",
+        "definition": "Organize people to shift political power"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m04-l27-q014",
+    "type": "multiple_select",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "medium",
+    "question": "Which actions support a just transition for workers and communities? Select all that apply.",
+    "explanation": "A just transition protects people, shares benefits and avoids shifting environmental harm elsewhere.",
+    "options": [
+      "Community benefit agreements",
+      "Retraining and temporary wage assistance",
+      "Involving affected workers in planning",
+      "Moving pollution hazards to other communities"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "espm15-m04-l27-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 27: Sustainability Transitions",
+    "difficulty": "easy",
+    "question": "Which personal action best reflects the lecture's advice for advancing transitions?",
+    "explanation": "The lecture emphasizes collective action, learning, voting and building alternatives with others.",
+    "options": [
+      "Wait until every technology is perfect",
+      "Rely exclusively on individual purchases",
+      "Join coalitions and work with others on practical solutions",
+      "Avoid participating in community decisions"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l28-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "easy",
+    "question": "What does scarcity mean in economics?",
+    "explanation": "Scarcity requires choices about how to allocate limited resources.",
+    "options": [
+      "Resources are limited relative to people's wants",
+      "Resources are always free",
+      "Markets have unlimited supplies of everything",
+      "People have no needs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l28-q002",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "easy",
+    "question": "What does economic efficiency focus on?",
+    "explanation": "Efficiency concerns how well resources are allocated; equity concerns fairness in the distribution.",
+    "options": [
+      "Giving everyone exactly the same income",
+      "Maximizing pollution",
+      "Making all prices identical",
+      "Using resources to maximize overall net societal benefits"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l28-q003",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "easy",
+    "question": "What does equity focus on?",
+    "explanation": "Equity asks who receives benefits and who bears costs, not just the size of the total.",
+    "options": [
+      "Only total economic output",
+      "Fairness in the distribution of benefits and burdens",
+      "Only low production costs",
+      "Only the price of electricity"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l28-q004",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "medium",
+    "question": "A project increases total economic benefits but its gains go only to wealthy households while poorer households bear costs. What distinction does this illustrate?",
+    "explanation": "An outcome can improve total benefits yet raise fairness concerns about who gains and loses.",
+    "options": [
+      "Equity measures only GDP",
+      "Efficiency always guarantees equity",
+      "Scarcity no longer exists",
+      "Efficiency and equity are different concerns"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l28-q005",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "easy",
+    "question": "What is a market failure?",
+    "explanation": "A market fails when its outcome does not maximize total social benefits under the economic framework.",
+    "options": [
+      "A market outcome that fails to allocate resources efficiently",
+      "Any increase in prices",
+      "A business that earns less than expected",
+      "A situation where consumers choose different products"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l28-q006",
+    "type": "short_answer",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "easy",
+    "question": "What economic term means a cost or benefit of an activity borne by third parties and not reflected in the market price?",
+    "explanation": "An externality affects people outside a transaction and is not fully reflected in its price.",
+    "acceptedAnswers": [
+      "externality",
+      "externalities"
+    ]
+  },
+  {
+    "id": "espm15-m04-l28-q007",
+    "type": "matching",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "easy",
+    "question": "Match each externality type to an example.",
+    "explanation": "External costs or benefits extend beyond the buyer and seller.",
+    "pairs": [
+      {
+        "term": "Negative externality",
+        "definition": "Pollution harms people who did not buy the product"
+      },
+      {
+        "term": "Positive externality",
+        "definition": "An activity benefits other people without compensation"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m04-l28-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "medium",
+    "question": "A factory sells inexpensive products but nearby residents pay for pollution-related health problems. What is this an example of?",
+    "explanation": "The factory's market price leaves out harm borne by others, so market decisions can lead to too much pollution.",
+    "options": [
+      "Negative externality and market failure",
+      "An efficient allocation with no external cost",
+      "A positive externality",
+      "A private benefit only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l28-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "easy",
+    "question": "Which expression describes social cost when production creates an external cost?",
+    "explanation": "Social cost accounts for both costs paid by the producer and harm imposed on others.",
+    "options": [
+      "Private cost only",
+      "External cost ÷ private cost",
+      "Private cost - external cost",
+      "Private cost + external cost"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l28-q010",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "medium",
+    "question": "Producing a good costs a firm $50 and creates $20 of uncompensated pollution damage per unit. What is the social cost per unit?",
+    "explanation": "Add the private production cost and the external damage: $50 + $20 = $70.",
+    "options": [
+      "$30",
+      "$20",
+      "$50",
+      "$70"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l28-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "easy",
+    "question": "What does the social cost of carbon (SCC) estimate?",
+    "explanation": "The SCC values the additional climate damages from a small emission increase across sectors and time.",
+    "options": [
+      "Global additional economic damages from one extra metric ton of CO2 emitted",
+      "The market price of coal",
+      "The total cost of all climate policy",
+      "The cost of extracting one ton of carbon"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l28-q012",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "medium",
+    "question": "Why can a carbon tax improve economic efficiency?",
+    "explanation": "Pricing pollution brings private incentives closer to social costs and encourages lower-emitting choices.",
+    "options": [
+      "It makes fossil fuels physically emission-free",
+      "It makes emitters face more of the external damage from their emissions",
+      "It removes scarcity from the economy",
+      "It guarantees equal household income"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l28-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "hard",
+    "question": "A hypothetical SCC is $100 per metric ton of CO2. A facility emits 2,500 metric tons in a year. Using that constant SCC, what is the estimated additional damage?",
+    "explanation": "Multiply 2,500 tons by $100 per ton = $250,000. This is an illustrative calculation, not a claim about the official SCC.",
+    "options": [
+      "$25,000",
+      "$100,000",
+      "$2,500",
+      "$250,000"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l28-q014",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "hard",
+    "question": "A business can avoid one ton of CO2 at a cost of $40. Assume a $100-per-ton carbon tax and no other changes. What is its direct financial incentive?",
+    "explanation": "Avoiding the emission costs $40 but avoids a $100 tax, yielding a $60 net saving.",
+    "options": [
+      "Avoid the ton and lose $100 net",
+      "It is indifferent",
+      "Avoid the ton and save $60 net",
+      "Emit and save $60 net"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l28-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 28: Climate Change Economics",
+    "difficulty": "medium",
+    "question": "Why does the lecture favor using a global rather than domestic SCC?",
+    "explanation": "CO2 affects the global climate, so domestic-only damage estimates omit harms to people elsewhere.",
+    "options": [
+      "Climate damages cross national borders",
+      "Domestic costs include all worldwide damage automatically",
+      "All climate damage occurs only in the emitting country",
+      "GDP is identical in every nation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l29-q001",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "easy",
+    "question": "What is air pollution?",
+    "explanation": "Air pollution can include gases, particles and biological agents that affect health and the environment.",
+    "options": [
+      "Contamination by agents that alter the atmosphere's natural characteristics",
+      "Only visible smoke from factories",
+      "Only gases that originate naturally",
+      "Any movement of air through the atmosphere"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l29-q002",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "easy",
+    "question": "What makes a pollutant primary?",
+    "explanation": "Primary describes how pollution enters the air, not how harmful it is.",
+    "options": [
+      "It occurs only in the stratosphere",
+      "It is always the most toxic pollutant",
+      "It forms only after atmospheric reactions",
+      "It is emitted directly from a source"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l29-q003",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "easy",
+    "question": "What makes a pollutant secondary?",
+    "explanation": "Secondary pollutants are made in the air from precursor substances.",
+    "options": [
+      "It is found only at night",
+      "It is less harmful than primary pollution",
+      "It is emitted directly from a tailpipe",
+      "It forms through chemical reactions in the atmosphere"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l29-q004",
+    "type": "matching",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "easy",
+    "question": "Match these atmospheric chemistry abbreviations with their meanings.",
+    "explanation": "Recognizing these symbols makes the photochemical smog mechanism easier to read.",
+    "pairs": [
+      {
+        "term": "VOC",
+        "definition": "Volatile organic compounds"
+      },
+      {
+        "term": "NOx",
+        "definition": "Nitrogen oxides, chiefly NO and NO2 here"
+      },
+      {
+        "term": "PM",
+        "definition": "Particulate matter"
+      },
+      {
+        "term": "O3",
+        "definition": "Ozone"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m04-l29-q005",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "easy",
+    "question": "Which pair is emphasized as the two main components of modern photochemical smog?",
+    "explanation": "Ozone and fine particles contribute substantially to air pollution mortality and are central components of smog.",
+    "options": [
+      "Oxygen and nitrogen",
+      "Carbon dioxide and argon",
+      "Ozone and particulate matter",
+      "Lead and helium"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l29-q006",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "medium",
+    "question": "Which simplified relationship describes photochemical smog formation in the lecture?",
+    "explanation": "Sunlight drives chemical reactions involving VOCs and nitrogen oxides, forming ozone and secondary particles. This is a process summary, not a balanced equation.",
+    "options": [
+      "Oxygen + water → lead",
+      "Ozone + nitrogen → sunlight",
+      "CO2 + sunlight → directly emitted soot",
+      "VOC + NOx + sunlight → ozone and secondary particles"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l29-q007",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "easy",
+    "question": "Which source contributes much of global VOC emissions according to the lecture?",
+    "explanation": "The lecture attributes about 90% of global VOC emissions to natural plant emissions; human sources can be important in polluted urban areas.",
+    "options": [
+      "Only coal power plants",
+      "Only ocean spray",
+      "Natural emissions from plants, especially forests",
+      "Only automobile exhaust"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l29-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "easy",
+    "question": "Which activities are major sources of NOx according to the lecture?",
+    "explanation": "Fuel burning and fertilizer-related soil emissions are important nitrogen oxide sources.",
+    "options": [
+      "Combustion and fertilizer-related emissions",
+      "Only melting snow",
+      "Only evaporation from lakes",
+      "Only plant photosynthesis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l29-q009",
+    "type": "true_false",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "easy",
+    "question": "Particulate matter can be emitted directly or formed through atmospheric reactions.",
+    "explanation": "Primary particles include directly emitted smoke or dust; secondary particles form from atmospheric chemical reactions.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l29-q010",
+    "type": "matching",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "medium",
+    "question": "Match each pollutant with its classification in the lecture's air quality table.",
+    "explanation": "CO is directly emitted, ozone forms in air, and particles can originate by both pathways.",
+    "pairs": [
+      {
+        "term": "Carbon monoxide (CO)",
+        "definition": "Primary"
+      },
+      {
+        "term": "Ozone (O3)",
+        "definition": "Secondary"
+      },
+      {
+        "term": "PM2.5",
+        "definition": "Both primary and secondary"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m04-l29-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "medium",
+    "question": "When does primary air pollution tend to accumulate most strongly in the lecture's simplified comparison?",
+    "explanation": "Cold stable conditions and weak winds limit dilution, allowing directly emitted pollution to accumulate.",
+    "options": [
+      "Windy summer afternoons",
+      "Cold, stagnant winter nights",
+      "During rapid ventilation by clean air",
+      "During strong vertical mixing"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l29-q012",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "medium",
+    "question": "When is photochemical secondary pollution typically highest?",
+    "explanation": "Heat and sunlight promote photochemical reactions, while stagnant air allows products to build up.",
+    "options": [
+      "Cold nights without sunlight",
+      "Hot, sunny, stagnant summer days",
+      "Days with strong clean-air ventilation",
+      "During the coldest polar nights"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l29-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "medium",
+    "question": "Why are coastal California and the Central Valley prone to pollution episodes?",
+    "explanation": "An inversion places warm air above cooler surface air, suppressing vertical mixing and trapping emissions.",
+    "options": [
+      "Sea-breeze and valley inversions can trap pollutants near the ground",
+      "Cold air always rises through warmer air",
+      "California produces all US ozone directly from vehicles",
+      "The state receives no atmospheric winds"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l29-q014",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "easy",
+    "question": "What does PM2.5 refer to?",
+    "explanation": "The number indicates particle size, not concentration or a chemical formula.",
+    "options": [
+      "Particles larger than 25 centimeters",
+      "Ozone at 2.5 ppm",
+      "Particles with aerodynamic diameters of about 2.5 micrometers or smaller",
+      "A gas containing 2.5 oxygen atoms"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l29-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "easy",
+    "question": "What is the purpose of an ambient air quality standard?",
+    "explanation": "Standards specify allowable ambient levels for particular pollutants and averaging periods.",
+    "options": [
+      "Measure annual emissions from every individual car",
+      "Set concentration limits over specified averaging periods to protect health and welfare",
+      "Set the total amount of atmospheric nitrogen",
+      "Require every pollutant to have the same concentration"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l29-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "medium",
+    "question": "Using the lecture's ozone standard of 0.070 ppm over eight hours, which eight-hour average exceeds the listed level?",
+    "explanation": "0.085 is greater than 0.070. The comparison is to the lecture's numerical level, not a full regulatory attainment determination.",
+    "options": [
+      "0.040 ppm",
+      "0.085 ppm",
+      "0.060 ppm",
+      "0.070 ppm"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l29-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "easy",
+    "question": "According to the lecture's 2025 rankings, which state has five of the ten most ozone-polluted metropolitan areas?",
+    "explanation": "The slide lists several California regions including Los Angeles, Visalia and Bakersfield.",
+    "options": [
+      "New York",
+      "California",
+      "Ohio",
+      "Florida"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l29-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "medium",
+    "question": "How did US emissions of principal pollutants such as CO, lead and NOx change from 1980 to 2024 in the lecture data?",
+    "explanation": "The lecture reports declines of 77% for CO, 99% for lead and 75% for NOx, illustrating progress despite economic and population growth.",
+    "options": [
+      "They decreased substantially",
+      "They stayed unchanged",
+      "They all increased at the same rate",
+      "They all doubled"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l29-q019",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "hard",
+    "question": "A pollutant's annual emissions fall from 100 units to 25 units. What is the percentage reduction?",
+    "explanation": "Subtract 25 from 100, divide by the original 100 and multiply by 100: 75%.",
+    "options": [
+      "50%",
+      "25%",
+      "75%",
+      "400%"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l29-q020",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "medium",
+    "question": "What happened to peak urban ozone concentrations in Los Angeles over the multidecade period discussed in lecture?",
+    "explanation": "Controlling VOC and NOx emissions helped reduce ozone, but improvements took decades.",
+    "options": [
+      "They remained identical because ozone is secondary",
+      "They fell to zero immediately",
+      "They increased continuously despite all controls",
+      "They declined substantially as precursor emissions were controlled"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l29-q021",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "medium",
+    "question": "How can air pollution from distant regions affect California?",
+    "explanation": "Long-range atmospheric transport connects air quality across geographic boundaries.",
+    "options": [
+      "Air pollution travels only vertically",
+      "Only pollution emitted inside California can affect the state",
+      "Winds can carry pollution and its precursors across regions and oceans",
+      "All pollutants disappear immediately after release"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l29-q022",
+    "type": "multiple_select",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "medium",
+    "question": "Select factors that can make future California air quality worse as climate changes.",
+    "explanation": "Hot stagnant conditions favor secondary pollution and wildfires release particles and gases, potentially offsetting gains from emission controls.",
+    "options": [
+      "More wildfire smoke",
+      "More hot stagnant days",
+      "Reduced emissions from all sources",
+      "Warmer conditions that promote smog formation"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m04-l29-q023",
+    "type": "multiple_choice",
+    "topic": "Lecture 29: Tropospheric Air Pollution",
+    "difficulty": "hard",
+    "question": "A city cuts traffic emissions, yet experiences high PM2.5 during a wildfire. Which interpretation is best?",
+    "explanation": "Air quality depends on multiple sources, atmospheric transport and weather; a single episode need not reverse long-term improvements.",
+    "options": [
+      "PM2.5 cannot come from fires",
+      "Local emission controls help, but smoke and weather can still raise particle concentrations",
+      "Traffic controls must have increased emissions",
+      "Any high PM2.5 event proves pollution controls never work"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l30-q001",
+    "type": "fill_blank",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "Complete the formula: ozone contains three oxygen atoms, so its chemical formula is ____.",
+    "explanation": "Ozone contains three oxygen atoms; ordinary molecular oxygen contains two (O2).",
+    "acceptedAnswers": [
+      "O3",
+      "O₃"
+    ]
+  },
+  {
+    "id": "espm15-m04-l30-q002",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "Approximately what share of atmospheric ozone is in the stratosphere, according to the lecture?",
+    "explanation": "About nine-tenths of atmospheric ozone is in the stratosphere; the rest is mainly in the troposphere.",
+    "options": [
+      "1%",
+      "10%",
+      "90%",
+      "50%"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l30-q003",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "Why is stratospheric ozone important for life at Earth's surface?",
+    "explanation": "The ozone layer acts as a UV shield, reducing harmful radiation reaching the surface.",
+    "options": [
+      "It blocks all visible sunlight",
+      "It prevents atmospheric circulation",
+      "It produces all atmospheric oxygen",
+      "It absorbs harmful solar ultraviolet radiation"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l30-q004",
+    "type": "matching",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "Match each ozone location with its main effect.",
+    "explanation": "The molecule is the same in both layers; its location determines its principal environmental role.",
+    "pairs": [
+      {
+        "term": "Stratospheric ozone",
+        "definition": "Protects life by absorbing ultraviolet radiation"
+      },
+      {
+        "term": "Tropospheric ozone",
+        "definition": "Harms human health and vegetation"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m04-l30-q005",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "Why does temperature generally increase with height in the stratosphere?",
+    "explanation": "UV absorption transfers energy to stratospheric air, making the upper part warmer.",
+    "options": [
+      "Air is heated only by contact with the ground",
+      "Clouds release latent heat everywhere",
+      "Ozone and molecular oxygen absorb solar UV radiation",
+      "Pressure increases with altitude"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l30-q006",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "medium",
+    "question": "Why is ozone concentrated in the stratosphere rather than near Earth's surface in the natural Chapman mechanism?",
+    "explanation": "Ozone production requires both energetic sunlight and oxygen molecules. Their availability with altitude helps determine the ozone layer.",
+    "options": [
+      "UV light can split O2 there, and enough O2 is available to form O3",
+      "Ozone is lighter than all other gases and floats upward",
+      "The stratosphere lacks oxygen",
+      "Ozone is made only by plants at high altitude"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l30-q007",
+    "type": "matching",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "Match the symbols used in the Chapman reactions.",
+    "explanation": "The subscripts tell you how many oxygen atoms are present. Light can split molecules, and M helps stabilize newly formed ozone.",
+    "pairs": [
+      {
+        "term": "O",
+        "definition": "A single oxygen atom"
+      },
+      {
+        "term": "O2",
+        "definition": "Molecular oxygen"
+      },
+      {
+        "term": "O3",
+        "definition": "Ozone"
+      },
+      {
+        "term": "hν",
+        "definition": "A photon of light"
+      },
+      {
+        "term": "M",
+        "definition": "A third molecule that carries away excess energy"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m04-l30-q008",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "In the Chapman reaction O2 + hν → O + O, what does sunlight do?",
+    "explanation": "Photolysis means light breaks a molecule apart. One O2 contains two oxygen atoms, so it can produce two O atoms.",
+    "options": [
+      "Destroys two ozone molecules",
+      "Turns oxygen atoms into carbon",
+      "Splits one oxygen molecule into two oxygen atoms",
+      "Combines oxygen into ozone directly"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l30-q009",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "Which reaction forms ozone in the Chapman mechanism?",
+    "explanation": "One oxygen atom joins an O2 molecule. M carries away excess energy and is unchanged, helping the new ozone molecule stay together.",
+    "options": [
+      "O3 + O → 2 O2",
+      "O3 + hν → O2 + O",
+      "O + O2 + M → O3 + M",
+      "O2 + hν → O + O"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l30-q010",
+    "type": "multiple_select",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "Which substances have increased due to human activity and contribute to stratospheric ozone depletion according to the lecture? Select all that apply.",
+    "explanation": "The lecture identifies human-driven increases in N2O, CH4 and CFCs as contributors to ozone-loss chemistry; these gases are not all direct chlorine sources.",
+    "options": [
+      "Methane (CH4)",
+      "Nitrous oxide (N2O)",
+      "Argon (Ar)",
+      "Chlorofluorocarbons (CFCs)"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "espm15-m04-l30-q011",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "What happens in O3 + hν → O2 + O?",
+    "explanation": "Ozone absorbs light and breaks apart. This changes the form of odd oxygen but does not remove the odd oxygen family.",
+    "options": [
+      "Two oxygen molecules combine into ozone",
+      "An oxygen atom becomes carbon dioxide",
+      "Ozone reacts with chlorine to form ClO",
+      "A photon splits ozone into molecular oxygen and an oxygen atom"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l30-q012",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "What is odd oxygen (Ox) in the lecture's Chapman mechanism?",
+    "explanation": "Odd oxygen counts atomic oxygen and ozone together, because they rapidly interconvert. O2 is not part of this family.",
+    "options": [
+      "O3 + CO2",
+      "O + O3",
+      "O2 alone",
+      "O2 + O3"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l30-q013",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "medium",
+    "question": "Which Chapman reaction represents net destruction of odd oxygen?",
+    "explanation": "The reactants contain two odd-oxygen units. The products contain only ordinary O2, so odd oxygen is removed.",
+    "options": [
+      "O2 + hν → O + O",
+      "O3 + O → 2 O2",
+      "O + O2 + M → O3 + M",
+      "O3 + hν → O2 + O"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l30-q014",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "medium",
+    "question": "Why does O3 photolysis alone not permanently remove odd oxygen in the Chapman cycle?",
+    "explanation": "O3 becomes O + O2. The single O atom remains part of Ox and may react with O2 to form ozone again.",
+    "options": [
+      "It produces O, which still belongs to odd oxygen and can reform ozone",
+      "It creates chlorine atoms",
+      "It produces only O2",
+      "It destroys all oxygen atoms"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l30-q015",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "medium",
+    "question": "What does chemical steady state mean for odd oxygen?",
+    "explanation": "At steady state, ongoing production and loss balance so the odd-oxygen inventory does not change. Chapman reactions 2 and 3 are fast exchanges between O and O3.",
+    "options": [
+      "Its production rate equals its loss rate",
+      "Chemical reactions have completely stopped",
+      "Its concentration must be zero",
+      "Its loss rate always exceeds production"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l30-q016",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "medium",
+    "question": "Why did the original Chapman model predict more ozone than was observed?",
+    "explanation": "The model captured the basic ozone profile, but additional loss pathways were needed to explain lower observed concentrations.",
+    "options": [
+      "It did not include molecular oxygen",
+      "It assumed no solar UV light",
+      "It omitted important catalytic ozone-loss reactions",
+      "It assumed ozone was a greenhouse gas only"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l30-q017",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "What is a catalyst in an ozone-loss cycle?",
+    "explanation": "A catalyst can participate in one step and reappear in a later step, allowing repeated reactions.",
+    "options": [
+      "A substance permanently consumed every time ozone is destroyed",
+      "A molecule that always blocks sunlight",
+      "A substance regenerated during the cycle that speeds up the net reaction",
+      "The final O2 product"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l30-q018",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "medium",
+    "question": "Consider the first catalytic step O3 + X → XO + O2. What happens to X in this step?",
+    "explanation": "X takes an oxygen atom from ozone. The next reaction can regenerate X, so the overall cycle does not consume it.",
+    "options": [
+      "It becomes two O3 molecules",
+      "It temporarily gains an oxygen atom to form XO",
+      "It turns into sunlight",
+      "It disappears permanently"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l30-q019",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "hard",
+    "question": "Given O3 + X → XO + O2 and O + XO → X + O2, what is the net reaction after canceling X and XO?",
+    "explanation": "Add the two equations and cancel X and XO, which occur on both sides. O3 and O are consumed; two O2 molecules remain.",
+    "options": [
+      "O3 + O → 2 O2",
+      "X + XO → 2 O2",
+      "O + O2 → O3",
+      "O3 + X → XO + O2"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l30-q020",
+    "type": "matching",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "medium",
+    "question": "Match these chlorine-cycle stages to the reaction examples in lecture.",
+    "explanation": "Initiation releases reactive chlorine, propagation destroys odd oxygen, termination stores chlorine in a less reactive form, and recycling releases it again.",
+    "pairs": [
+      {
+        "term": "Initiation",
+        "definition": "CF2Cl2 + hν → CF2Cl + Cl"
+      },
+      {
+        "term": "Propagation",
+        "definition": "Cl + O3 → ClO + O2"
+      },
+      {
+        "term": "Termination",
+        "definition": "Cl + CH4 → HCl + CH3"
+      },
+      {
+        "term": "Recycling",
+        "definition": "HCl + OH → Cl + H2O"
+      }
+    ]
+  },
+  {
+    "id": "espm15-m04-l30-q021",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "medium",
+    "question": "Why can CFCs released near Earth's surface reach the stratosphere?",
+    "explanation": "The lecture describes CFC lifetimes of around a century. Their persistence allows transport before UV light breaks them down.",
+    "options": [
+      "They are long-lived and can survive transport through the troposphere",
+      "They instantly turn into ozone at the surface",
+      "They are destroyed by every collision with oxygen",
+      "They are produced exclusively in the stratosphere"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l30-q022",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "hard",
+    "question": "Given NO + O3 → NO2 + O2 and NO2 + O → NO + O2, which species are canceled when deriving the net equation?",
+    "explanation": "NO and NO2 appear on both sides of the combined equations. The net result is O3 + O → 2 O2, just as in the general catalytic cycle.",
+    "options": [
+      "NO and NO2",
+      "O2 and O3",
+      "O and O2",
+      "O3 and O"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l30-q023",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "Which family of reactive species was identified as the dominant cause of Antarctic ozone-hole loss?",
+    "explanation": "Aircraft measurements in 1987 linked elevated ClO with ozone depletion, supporting chlorine catalytic loss.",
+    "options": [
+      "Molecular nitrogen",
+      "CO2",
+      "SOx",
+      "ClOx (Cl and ClO)"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "espm15-m04-l30-q024",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "medium",
+    "question": "What role do polar stratospheric clouds (PSCs) play in ozone depletion?",
+    "explanation": "Cloud-surface reactions transform chlorine reservoirs into forms such as Cl2 that can release reactive chlorine when sunlight returns.",
+    "options": [
+      "They permanently remove all chlorine from the atmosphere",
+      "Their surfaces promote reactions that convert stored chlorine into forms that can become reactive",
+      "They prevent sunlight from ever returning",
+      "They form ozone by photosynthesis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "espm15-m04-l30-q025",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "medium",
+    "question": "Why is springtime ozone depletion generally more severe over Antarctica than the Arctic?",
+    "explanation": "The lecture's temperature graph shows Antarctica remaining below the PSC formation threshold (around −78°C) longer; Arctic losses are more variable.",
+    "options": [
+      "Antarctic winter stratospheric air is colder for longer, favoring more PSC formation",
+      "Antarctica receives sunlight throughout winter",
+      "The Arctic has no chlorine compounds",
+      "The Arctic has no stratosphere"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "espm15-m04-l30-q026",
+    "type": "ordering",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "hard",
+    "question": "Order the seasonal development of the Antarctic ozone hole, beginning in autumn.",
+    "explanation": "Cold isolated winter conditions prepare reactive chlorine. Sunlight enables rapid springtime loss, and later mixing helps end the seasonal hole.",
+    "items": [
+      "Polar vortex forms and isolates cooling air",
+      "Very cold winter air allows PSC formation",
+      "Cloud reactions activate chlorine reservoirs",
+      "Spring sunlight returns and catalytic ozone loss accelerates",
+      "Vortex breaks up and ozone-rich air mixes back in"
+    ]
+  },
+  {
+    "id": "espm15-m04-l30-q027",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "medium",
+    "question": "Which statement best describes the historical geographic pattern of stratospheric ozone depletion presented in the lecture?",
+    "explanation": "The lecture distinguishes widespread historical depletion from the much stronger seasonal Antarctic ozone hole, first reported in 1985. Arctic spring losses also occur.",
+    "options": [
+      "Ozone increased at all latitudes throughout the late 20th century",
+      "Ozone declined only at the equator",
+      "Global downward trends occurred, with particularly severe Antarctic spring losses and Arctic spring losses",
+      "Ozone loss occurred only in surface air"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l30-q028",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "easy",
+    "question": "Which international agreement phased out production of major ozone-depleting substances?",
+    "explanation": "The Montreal Protocol targets ozone-depleting substances such as CFCs and has been strengthened over time.",
+    "options": [
+      "Paris Agreement",
+      "Clean Water Act",
+      "Montreal Protocol (1987)",
+      "Kyoto Protocol"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "espm15-m04-l30-q029",
+    "type": "multiple_choice",
+    "topic": "Lecture 30: Stratospheric Ozone Depletion",
+    "difficulty": "medium",
+    "question": "Why is stratospheric ozone recovery gradual even after CFC production is phased out?",
+    "explanation": "The lecture's recovery projection shows stratospheric chlorine falling slowly. Long atmospheric lifetimes mean the benefits take time to fully appear.",
+    "options": [
+      "The agreement increased CFC production indefinitely",
+      "Ozone cannot form again once destroyed",
+      "Solar UV radiation has stopped reaching Earth",
+      "Existing long-lived ozone-depleting substances remain in the atmosphere for decades"
+    ],
+    "correct": 3
+  }
+]
