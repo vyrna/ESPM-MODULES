@@ -1,0 +1,30 @@
+[
+  {
+    "id": "module2",
+    "title": "Module 2",
+    "file": "questions/module2.json",
+    "theme": "forest"
+  },
+  {
+    "id": "module3",
+    "title": "Module 3",
+    "file": "questions/module3.json",
+    "theme": "teal"
+  },
+  {
+    "id": "module4",
+    "title": "Module 4",
+    "file": "questions/module4.json",
+    "theme": "olive"
+  },
+  {
+    "id": "module5",
+    "title": "Module 5",
+    "file": "questions/module5.json",
+    "theme": "pine",
+    "modes": {
+      "learning": "questions/module5-learning.json",
+      "test": "questions/module5-test.json"
+    }
+  }
+]
